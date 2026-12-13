@@ -4,7 +4,7 @@ The canonical example is `pages/studying-en/pre-a1/words-list-cambridge-starters
 
 ## 1. Files and paths
 
-- Page: `pages/studying-en/topics/<topic>.html`. Topic pages are **shared by every level** (Starters, Movers, Flyers): Starters words first, higher-level words tagged on the chip (`<i>Movers</i>`, `<i>Flyers</i>`). Moved here from `pre-a1/` on 2026-11-02, together with the parent's empty placeholder pages: fill the existing placeholder in `topics/` when there is one (see `starters-syllabus.md` §3); do not create a duplicate.
+- Page: `pages/studying-en/topics/<topic>.html`. Topic pages are **shared by every level** (Starters, Movers, Flyers): Starters words first, higher-level words tagged on the chip (`<i>Movers</i>`, `<i>Flyers</i>`). Moved here from `pre-a1/` on 2026-11-02, together with the parent's empty placeholder pages: fill the existing placeholder in `topics/` when there is one (see `topic-inventory.md` §2); do not create a duplicate.
 - Styles: `../../pages-styles.css` then `../studying-en-styles.css`. Scripts at the end of `<body>`: `../../pages-scripts.js` then `../studying-en-scripts.js`. Same depth for every level folder.
 - `<html lang="en">`. Title: `<Topic> - English Topics - My Personal Planet`. Page meta: `Level: Starters and up (higher-level words are tagged)`.
 - No inline `<style>` and no hard-coded colours in the page. Everything comes from the two stylesheets.
@@ -18,7 +18,7 @@ The canonical example is `pages/studying-en/pre-a1/words-list-cambridge-starters
    2. **Videos for the words** `Watch`: a `video-grid` of 2 to 4 `video-card`s.
    3. **Basic sentences** `Sentences`: a `pattern-grid` of 4 `pattern`s (always an even number), then the `talk-box`.
    4. **Videos for the sentences** `Watch`: a `video-grid` of 2 to 4 `video-card`s.
-4. **Parent's corner** (`summary-box`): one game for this topic (from `teaching-coach.md`), the two mistakes children most often make with this topic, and how to correct them kindly.
+4. **Parent's corner** (`summary-box`): one game for this topic (from the en-tutor game bank), the two mistakes children most often make with this topic, and how to correct them kindly.
 5. **Review** (`content-section`): five quick questions the parent asks at the start of the next session, using only this topic's words. Plain `ol.numbered-outline`.
 
 ## 3. Words
@@ -30,9 +30,9 @@ The canonical example is `pages/studying-en/pre-a1/words-list-cambridge-starters
 
 ## 4. Sentences
 
-- Four patterns per page, chosen from `starters-syllabus.md` §2 to fit the topic. Each `pattern` has a `pattern-formula` (`I've got ___.`) and four `li`s.
+- Four patterns per page, chosen from the Starters sentence patterns (kept with the en-tutor skill) to fit the topic. Each `pattern` has a `pattern-formula` (`I've got ___.`) and four `li`s.
 - At least one pattern is a question with answers: question `li`, answer `li class="a"`.
-- Only Starters words, plus the page's own topic words. Before writing, grep any word you are unsure of (see the syllabus file). Watch especially: *touch, tall, fast, hungry, party, buy, cook, help, near, by* are **not** Starters words.
+- Only Starters words, plus the page's own topic words. Before writing, grep any word you are unsure of (see `topic-inventory.md` §1). Watch especially: *touch, tall, fast, hungry, party, buy, cook, help, near, by* are **not** Starters words.
 - Short: 3–9 words per sentence. Present tense. One new idea per sentence.
 - Wrap the topic's words in `<b>` (they get the highlight). Do not bold grammar words.
 - Each `li` is `<button class="say" aria-label="Listen">🔊</button><span>…</span>`; the script reads the `span`.
@@ -40,7 +40,7 @@ The canonical example is `pages/studying-en/pre-a1/words-list-cambridge-starters
 
 ## 5. Videos
 
-Follow `video-rules.md`. In the markup:
+Find and verify every video as the en-tutor video rules say. In the markup:
 
 ```html
 <article class="video-card">
@@ -77,4 +77,4 @@ Register in **both** `main-menu.js` and `main-menu-vn.js`, under Reading and Stu
 },
 ```
 
-Keep the entries in the syllabus order. Before adding, grep both menus for the hash to make sure it is not taken. After editing, load `http://localhost:8765/#/<hash>` in the preview and check that the page opens.
+Keep the entries in the order of `topic-inventory.md` §2. Before adding, grep both menus for the hash to make sure it is not taken. After editing, load `http://localhost:8765/#/<hash>` in the preview and check that the page opens.

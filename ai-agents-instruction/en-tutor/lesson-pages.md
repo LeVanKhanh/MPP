@@ -57,7 +57,7 @@ Reuse an existing class from `studying-en-styles.css` when the topic is close (`
 
 ## 7. Check before reporting
 
-Open the page with the `mpp-static` preview, then:
+Open the page in a local preview (`python -m http.server 8765` from the repo root, then `http://localhost:8765/`), then:
 
 - no console errors, no horizontal scroll at 375 px wide;
 - tap one word and one 🔊 (the button highlights), click one video (it turns into the player);

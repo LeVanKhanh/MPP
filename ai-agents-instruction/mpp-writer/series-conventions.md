@@ -89,4 +89,3 @@ Folder: `pages/information-technology/chief-ai-officer-program/`. Page frame as 
 Waiting for the author's decision:
 
 - **Course framework in the maturity-dimensions question (Q13 in the source).** The source does not name the maturity dimensions of the course framework, so the question says "the framework used in your course". Name them if the author supplies the course material.
-- **Series dictionary.** The folder has no `domain-ubiquitous-language.md` yet; create it in English (`study-notes.md` section 3) when the series is next edited.

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>The Three Layers of AI Risk - My Personal Planet</title>
+    <link rel="stylesheet" href="../../pages-styles.css">
+</head>
+<body>
+    <article class="content-article">
+        <header class="article-header">
+            <h1 class="page-title">Module 7 · The Three Layers of AI Risk</h1>
+            <p class="page-subtitle">A system can pass every technical test and still be unfair to some people or erode public trust.</p>
+            <p class="page-meta">Published: <time datetime="2026-12-13">December 13, 2026</time></p>
+        </header>
+
+        <div class="summary-box">
+            <p>In one minute</p>
+            <ul class="outline-list">
+                <li>AI risk has three layers: <strong>technical</strong> (does it work?), <strong>ethical</strong> (is it fair and respectful?), <strong>societal</strong> (what does it do to jobs, freedoms and trust?).</li>
+                <li>The layers overlap and affect each other.</li>
+                <li>Technical accuracy ≠ ethical acceptability ≠ public trust.</li>
+                <li>Separate <em>causes</em> (drift), <em>attack methods</em> (prompt injection) and <em>consequences</em> (leakage, degraded performance).</li>
+                <li>Track all three layers in one <strong>AI risk register</strong>.</li>
+            </ul>
+        </div>
+
+        <section class="content-section">
+            <h2 class="main-point">Layer 1 · Technical Risks</h2>
+            <p class="intro-text">Risks to accuracy, security and performance over the whole lifecycle. <sup><a href="#ref-1">[1]</a></sup></p>
+            <table class="content-table">
+                <thead>
+                    <tr><th>Risk</th><th>What it is</th><th>Main controls</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Hallucination</td><td>Plausible but false or ungrounded output</td><td>Grounding/RAG, source checks, human review</td></tr>
+                    <tr><td>False output</td><td>Any wrong result, including a classic ML misprediction</td><td>Evaluation, confidence thresholds, fallback</td></tr>
+                    <tr><td>Data poisoning</td><td>Training or fine-tuning data deliberately manipulated</td><td>Data provenance, write controls, integrity checks</td></tr>
+                    <tr><td>Adversarial attack</td><td>Crafted inputs or components that cause wrong behaviour</td><td>Threat modelling, adversarial testing, defence in depth</td></tr>
+                    <tr><td>Model drift</td><td>The world changes, so the model fits it less well</td><td>Monitor data and quality, retrain or roll back</td></tr>
+                    <tr><td>Performance degradation</td><td>Measured drop in quality or speed, from drift or other causes</td><td>Quality and latency monitoring, regression tests</td></tr>
+                    <tr><td>Prompt injection</td><td>Untrusted text in input or documents overrides the intended instructions</td><td>Separate data from instructions, least privilege, approval for sensitive actions</td></tr>
+                    <tr><td>Leakage</td><td>Sensitive data exposed through output, logs or tools; in ML, also invalid information leaking into training or evaluation</td><td>DLP, access control, redaction, correct data splits</td></tr>
+                    <tr><td>Overfitting</td><td>The model memorises training data, noise included, and generalises poorly</td><td>Independent test sets, regularisation, early stopping</td></tr>
+                </tbody>
+            </table>
+            <p>Also on the course slide for this layer: <strong>reliability</strong> (meets requirements consistently) and <strong>robustness</strong> (stays acceptable under noisy, shifted or hostile input).</p>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">Layer 2 · Ethical Risks</h2>
+            <p class="intro-text">Harm to people's rights, fairness, privacy or autonomy, even when the system meets its technical targets.</p>
+            <table class="content-table">
+                <thead>
+                    <tr><th>Risk</th><th>Example</th><th>Main controls</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Bias and unfairness</td><td>A hiring model learns from past decisions that under-represented some groups</td><td>Representative data, per-group evaluation, fairness criteria that fit the context</td></tr>
+                    <tr><td>Lack of transparency</td><td>Customers are not told AI helped decide their application</td><td>AI disclosure, model cards, audit trails</td></tr>
+                    <tr><td>Lack of explainability</td><td>A rejected loan applicant cannot learn which factors mattered</td><td>Suitable explanations, interpretable models, human review</td></tr>
+                    <tr><td>Reinforcing inequality, harming vulnerable groups</td><td>A voice-only service shuts out people who cannot use it</td><td>Impact assessment, inclusive design, accessible alternatives, appeals</td></tr>
+                    <tr><td>Consent, privacy, data misuse</td><td>Customer chats reused for training or staff monitoring beyond the stated purpose</td><td>Clear notices, purpose limitation, data minimisation, usage audits</td></tr>
+                    <tr><td>Misalignment</td><td>The system optimises a goal that differs from what people intended</td><td>Alignment evaluation, guardrails, limits on what it may do</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">Layer 3 · Societal Risks</h2>
+            <p class="intro-text">Effects that build up beyond the company that deployed the AI.</p>
+            <table class="content-table">
+                <thead>
+                    <tr><th>Risk</th><th>Example</th><th>Main controls</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Job and skill displacement</td><td>Staff rely on AI and lose the skill to check its work</td><td>Workforce impact assessment, upskilling, reskilling, redeployment</td></tr>
+                    <tr><td>Surveillance and civil liberties</td><td>Video analytics on employees makes them afraid to speak up</td><td>Purpose limits, proportionality, rights impact assessment</td></tr>
+                    <tr><td>Misinformation and deepfakes</td><td>A fake video of an executive used to trick employees</td><td>Grounding, content provenance, verification through a second channel</td></tr>
+                    <tr><td>Policy gaps and regulation</td><td>Internal policy says nothing about what AI agents may execute</td><td>AI inventory, policy review, compliance mapping</td></tr>
+                    <tr><td>Erosion of public trust</td><td>An AI incident is never explained or fixed</td><td>Transparency, accountability, complaint and remedy processes</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">One System, Three Layers</h2>
+            <p class="intro-text">A recruiting AI can lose accuracy when the job market shifts (technical), reject one group of candidates more often (ethical), and make people stop trusting the hiring process (societal).</p>
+            <div class="sub-section">
+                <h3 class="sub-point-1">CAIO lens</h3>
+                <ul class="outline-list">
+                    <li>Technical: work with engineering and MLOps on quality criteria, testing and monitoring.</li>
+                    <li>Ethical: work with risk, legal and business owners on impact, fairness and human oversight.</li>
+                    <li>Societal: work with HR, privacy and executives on effects on workers, customers and trust.</li>
+                    <li>Record every risk in the register: use case, owner, likelihood, impact, controls, residual risk. <sup><a href="#ref-2">[2]</a></sup></li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">Don't Confuse</h2>
+            <ul class="outline-list">
+                <li><strong>Hallucination vs. false output:</strong> every hallucination is a false output, but not every false output is a hallucination.</li>
+                <li><strong>Drift vs. degradation:</strong> drift is change over time; degradation is a measured drop. Drift does not always cause degradation.</li>
+                <li><strong>Overfitting vs. data leakage:</strong> one memorises the data, the other uses information it should not have. Both make test scores look too good.</li>
+                <li><strong>Bias vs. fairness:</strong> bias is a systematic skew; fairness is the standard you judge against. No single fairness metric fits every case.</li>
+                <li><strong>Transparency vs. explainability:</strong> transparency says how and where AI is used; explainability says why it gave a particular result.</li>
+                <li><strong>Misinformation vs. disinformation:</strong> both are false; disinformation is meant to deceive.</li>
+                <li><strong>Upskilling vs. reskilling:</strong> better at the current job vs. ready for a new role.</li>
+            </ul>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">Check Yourself</h2>
+            <ol class="outline-list">
+                <li>Name two ethical risks of AI systems and explain briefly why they matter.</li>
+                <li>An AI agent is highly accurate but can read sensitive data and run any tool without limits. Should it go to production?</li>
+                <li>A hiring model has high overall accuracy but rejects qualified candidates from one group more often. What evidence do you need before approving it?</li>
+                <li>AI cuts operating cost but weakens staff expertise and customer trust. How would you weigh that and adjust the roadmap?</li>
+            </ol>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">References</h2>
+            <ol class="outline-list">
+                <li id="ref-1">OWASP Gen AI Security Project. <em>OWASP Top 10 for LLM Applications 2025</em>. Describes prompt injection, sensitive information disclosure, data and model poisoning and misinformation, with mitigations. <a href="https://genai.owasp.org/llm-top-10/" rel="noopener noreferrer" target="_blank">Read the original</a>.</li>
+                <li id="ref-2">NIST. <em>AI Risk Management Framework (AI RMF 1.0)</em>. A voluntary framework for identifying, measuring and managing AI risks across technical and societal dimensions. <a href="https://www.nist.gov/itl/ai-risk-management-framework" rel="noopener noreferrer" target="_blank">Read the original</a>.</li>
+            </ol>
+        </section>
+
+        <p class="helper-text"><a href="06-scaling-and-adoption.html">← Module 6 · Scaling and Adoption</a> · Next: <a href="08-governance-and-controls.html">Module 8 · Governance and Controls →</a></p>
+    </article>
+
+    <script src="../../pages-scripts.js"></script>
+</body>
+</html>

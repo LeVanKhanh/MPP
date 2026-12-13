@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>How Models Learn - My Personal Planet</title>
+    <link rel="stylesheet" href="../../pages-styles.css">
+    <link rel="stylesheet" href="../../diagram-styles.css">
+</head>
+<body>
+    <article class="content-article">
+        <header class="article-header">
+            <h1 class="page-title">Module 3 · How Models Learn</h1>
+            <p class="page-subtitle">Backpropagation finds the direction to improve; the optimizer takes the step; acceleration makes both affordable.</p>
+            <p class="page-meta">Published: <time datetime="2026-12-13">December 13, 2026</time></p>
+        </header>
+
+        <div class="summary-box">
+            <p>In one minute</p>
+            <ul class="outline-list">
+                <li>A <strong>neural network</strong> is layers of simple units with learnable <em>weights</em> and <em>biases</em>.</li>
+                <li>Training repeats one loop: predict, measure the error, compute gradients with <strong>backpropagation</strong>, update the weights with an <strong>optimizer</strong>.</li>
+                <li><strong>Deep learning</strong> is machine learning with many layers that learn useful features by themselves.</li>
+                <li><strong>AI acceleration</strong> makes training and inference faster and cheaper, and every technique has a trade-off.</li>
+            </ul>
+        </div>
+
+        <section class="content-section">
+            <h2 class="main-point">Neural Networks</h2>
+            <p class="intro-text">A typical unit computes <code>z = w·x + b</code>, then <code>a = f(z)</code>, where <code>f</code> is a non-linear activation function. Stacking layers (input → hidden → output) lets the network map inputs to predictions.</p>
+            <ul class="outline-list">
+                <li><strong>Weights</strong> store what the network has learned.</li>
+                <li><strong>Non-linear activations</strong> let it represent complex relationships; without them, many layers collapse into one linear map.</li>
+                <li><strong>The loss function</strong> scores how wrong a prediction is. Training tries to make it smaller.</li>
+            </ul>
+            <div class="sub-section">
+                <h3 class="sub-point-1">CAIO lens</h3>
+                <p>A neural network is not better by default. Compare it with a simpler model on data, explainability, cost and performance.</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">Backpropagation and the Training Loop</h2>
+            <p class="intro-text">Backpropagation uses the chain rule to compute the gradient of the loss with respect to every weight, passing derivatives backwards through the network. <sup><a href="#ref-1">[1]</a></sup></p>
+            <figure class="tool-diagram">
+                <svg role="img" aria-label="The training loop as four boxes in a row: forward pass computes the prediction, loss measures the error, backward pass computes the gradient with backpropagation, and optimizer step updates the weights. An arrow returns from the optimizer step to the forward pass for the next batch." viewBox="0 0 1120 240">
+                    <defs>
+                        <marker id="loop-arrow" markerWidth="10" markerHeight="10" markerUnits="strokeWidth" orient="auto" refX="9" refY="3">
+                            <path d="M0,0 L0,6 L9,3 z" fill="currentColor"></path>
+                        </marker>
+                    </defs>
+                    <rect class="node" x="40" y="40" width="230" height="70" rx="12"></rect>
+                    <text x="155" y="64">1 · Forward pass</text>
+                    <text class="small" x="155" y="88">compute prediction ŷ</text>
+
+                    <rect class="node" x="310" y="40" width="230" height="70" rx="12"></rect>
+                    <text x="425" y="64">2 · Loss</text>
+                    <text class="small" x="425" y="88">measure the error L</text>
+
+                    <rect class="node-alert" x="580" y="40" width="230" height="70" rx="12"></rect>
+                    <text x="695" y="64">3 · Backward pass</text>
+                    <text class="small" x="695" y="88">backpropagation: ∂L/∂w</text>
+
+                    <rect class="node" x="850" y="40" width="230" height="70" rx="12"></rect>
+                    <text x="965" y="64">4 · Optimizer step</text>
+                    <text class="small" x="965" y="88">w ← w − η · ∂L/∂w</text>
+
+                    <path class="arrow" d="M270 75 H306" marker-end="url(#loop-arrow)"></path>
+                    <path class="arrow" d="M540 75 H576" marker-end="url(#loop-arrow)"></path>
+                    <path class="arrow" d="M810 75 H846" marker-end="url(#loop-arrow)"></path>
+                    <path class="arrow" d="M965 110 V180 H155 V114" marker-end="url(#loop-arrow)"></path>
+                    <text class="small" x="560" y="200">repeat with the next batch of data</text>
+                </svg>
+                <figcaption><strong>Figure 1.</strong> Only step 3 is backpropagation. Step 4 belongs to the optimizer, which is why the two names are not interchangeable.</figcaption>
+            </figure>
+            <div class="sub-section">
+                <h3 class="sub-point-1">A worked example</h3>
+                <p>Model <code>ŷ = w·x</code>, loss <code>L = 0.5(ŷ − y)²</code>, with <code>x = 2</code>, <code>w = 1</code>, <code>y = 4</code>.</p>
+                <ul class="outline-list">
+                    <li>Forward: <code>ŷ = 2</code>, so <code>L = 0.5 × (2 − 4)² = 2</code>.</li>
+                    <li>Backward: <code>∂L/∂w = (ŷ − y)·x = −4</code>.</li>
+                    <li>Step with learning rate <code>η = 0.1</code>: <code>w = 1 − 0.1 × (−4) = 1.4</code>. The prediction moves towards 4.</li>
+                </ul>
+            </div>
+            <div class="sub-section">
+                <h3 class="sub-point-1">CAIO lens</h3>
+                <p>Training cost depends on model size, data, optimizer, hardware and how the work is spread across machines. Ask the team to track convergence, overfitting, and vanishing or exploding gradients.</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">Deep Learning</h2>
+            <p class="intro-text">Deep learning is the branch of machine learning that uses many-layered neural networks to learn representations of data. <sup><a href="#ref-2">[2]</a></sup></p>
+            <ul class="outline-list">
+                <li>Each layer transforms the output of the one before, so the model learns its own features instead of relying only on hand-made ones.</li>
+                <li>Common architectures: CNNs (images), RNNs (sequences), Transformers (language and much more).</li>
+                <li>Typical uses: speech recognition, image inspection, translation, recommendation, language models.</li>
+            </ul>
+            <div class="sub-section">
+                <h3 class="sub-point-1">CAIO lens</h3>
+                <p>Check data readiness, compute budget, maintainability and explainability. For tabular business data, a traditional model such as gradient boosting is often a strong baseline.</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">AI Acceleration</h2>
+            <p class="intro-text">Making training or inference faster and cheaper. Every technique buys something and pays for it.</p>
+            <table class="content-table">
+                <thead>
+                    <tr><th>Technique</th><th>Goal</th><th>Trade-off</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>GPU / TPU</td><td>Fast tensor maths</td><td>Cost, hardware dependence</td></tr>
+                    <tr><td>Mixed precision</td><td>Less memory, more throughput</td><td>Numerical stability</td></tr>
+                    <tr><td>Quantization</td><td>Smaller, cheaper inference</td><td>May lower quality</td></tr>
+                    <tr><td>Distillation</td><td>Move ability into a smaller model</td><td>Training cost, some ability lost</td></tr>
+                    <tr><td>Batching</td><td>More throughput</td><td>Can increase latency</td></tr>
+                    <tr><td>KV cache</td><td>Avoid recomputing keys and values while generating tokens</td><td>Uses memory</td></tr>
+                    <tr><td>Distributed training</td><td>Spread the work across machines</td><td>Communication overhead</td></tr>
+                </tbody>
+            </table>
+            <div class="sub-section">
+                <h3 class="sub-point-1">CAIO lens</h3>
+                <p>Benchmark on the real workload: p95 latency, throughput, cost per request, quality and utilisation. Optimising training and optimising inference are different problems. Buying GPUs alone does not solve either.</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">Don't Confuse</h2>
+            <ul class="outline-list">
+                <li><strong>Backpropagation vs. gradient descent:</strong> backpropagation computes the gradient; gradient descent (or another optimizer) uses it to update the weights.</li>
+                <li><strong>Deep learning vs. generative AI:</strong> generative AI is one use of deep learning, not all of it.</li>
+                <li><strong>Throughput vs. latency:</strong> batching serves more requests per second, but each request may wait longer.</li>
+            </ul>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">Check Yourself</h2>
+            <ol class="outline-list">
+                <li>Explain in two sentences how backpropagation differs from gradient descent.</li>
+                <li>Why can throughput rise while latency also rises?</li>
+                <li>When would you choose a simple model over a neural network?</li>
+            </ol>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">References</h2>
+            <ol class="outline-list">
+                <li id="ref-1">Rumelhart, D. E., Hinton, G. E., &amp; Williams, R. J. (1986). Learning representations by back-propagating errors. <em>Nature</em>, 323, 533–536. The paper that made backpropagation the standard way to train multi-layer networks. <a href="https://www.nature.com/articles/323533a0" rel="noopener noreferrer" target="_blank">Read the original</a>.</li>
+                <li id="ref-2">Goodfellow, I., Bengio, Y., &amp; Courville, A. (2016). <em>Deep Learning</em>. MIT Press. The standard textbook, free to read online, for every concept in this module. <a href="https://www.deeplearningbook.org/" rel="noopener noreferrer" target="_blank">Read the original</a>.</li>
+            </ol>
+        </section>
+
+        <p class="helper-text"><a href="02-ai-paradigms-and-history.html">← Module 2 · AI Paradigms and History</a> · Next: <a href="04-foundation-models-and-generative-ai.html">Module 4 · Foundation Models and Generative AI →</a></p>
+    </article>
+
+    <script src="../../pages-scripts.js"></script>
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI Paradigms and History - My Personal Planet</title>
+    <link rel="stylesheet" href="../../pages-styles.css">
+</head>
+<body>
+    <article class="content-article">
+        <header class="article-header">
+            <h1 class="page-title">Module 2 · AI Paradigms and History</h1>
+            <p class="page-subtitle">Every AI approach is a trade-off, and the two AI winters show what happens when promises run ahead of delivery.</p>
+            <p class="page-meta">Published: <time datetime="2026-12-13">December 13, 2026</time></p>
+        </header>
+
+        <div class="summary-box">
+            <p>In one minute</p>
+            <ul class="outline-list">
+                <li>Today's AI landscape mixes rule-based, predictive, deep, generative, multimodal and agentic approaches. They overlap; they are not maturity levels.</li>
+                <li><strong>Rule-based AI</strong> runs on explicit rules written by experts. <strong>Data-driven AI</strong> learns patterns from data. Many real systems are <strong>hybrid</strong>.</li>
+                <li>An <strong>AI winter</strong> is a period when trust and funding fall because results miss expectations. There were two: 1974–1980 and 1987–1993.</li>
+                <li>Capability is not reliability, and a good demo is not proof of business value.</li>
+            </ul>
+        </div>
+
+        <section class="content-section">
+            <h2 class="main-point">The AI Landscape Today</h2>
+            <p class="intro-text">Choose the approach from the business problem, not from the trend.</p>
+            <table class="content-table">
+                <thead>
+                    <tr><th>Approach</th><th>What it does</th><th>Enterprise example</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Rule-based AI</td><td>Reasons with predefined rules</td><td>Checking business rules</td></tr>
+                    <tr><td>Predictive AI / ML</td><td>Classifies, forecasts, spots anomalies</td><td>Demand forecasting, fraud detection</td></tr>
+                    <tr><td>Deep learning</td><td>Learns representations from complex data</td><td>Computer vision, speech recognition</td></tr>
+                    <tr><td>Generative AI</td><td>Produces text, code, images, audio</td><td>Copilots, drafting documents</td></tr>
+                    <tr><td>Multimodal AI</td><td>Combines several data types</td><td>Reading documents that contain images</td></tr>
+                    <tr><td>Agentic AI</td><td>Plans, uses tools, carries out multi-step tasks</td><td>Controlled workflow orchestration</td></tr>
+                </tbody>
+            </table>
+            <div class="sub-section">
+                <h3 class="sub-point-1">Capabilities and limits</h3>
+                <ul class="outline-list">
+                    <li><strong>Can:</strong> perceive (images, speech), predict, generate, support reasoning and planning, and act through tools within the permissions it is given.</li>
+                    <li><strong>Limits:</strong> hallucination, bias, distribution shift, missing context, cost, latency and security risk. Reasoning support does not guarantee correct reasoning.</li>
+                </ul>
+            </div>
+            <div class="sub-section">
+                <h3 class="sub-point-1">CAIO lens</h3>
+                <p>Judge each option on business value, feasibility, data readiness, risk, TCO and how well it integrates. Test it on the real task against a baseline, and keep a human in the loop before widening its autonomy.</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">Rule-based vs. Data-driven AI</h2>
+            <p class="intro-text">Rule-based: domain knowledge → rules + facts → inference engine → decision. Data-driven: training data → learning algorithm → trained model → prediction.</p>
+            <table class="content-table">
+                <thead>
+                    <tr><th></th><th>Rule-based AI</th><th>Data-driven AI</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Knowledge comes from</td><td>Explicit rules and expert knowledge</td><td>Data and training signals</td></tr>
+                    <tr><td>Changed by</td><td>Editing rules</td><td>Retraining or fine-tuning</td></tr>
+                    <tr><td>Explainability</td><td>Easy to trace, until many rules interact</td><td>Depends on the model and the explanation method</td></tr>
+                    <tr><td>Strong at</td><td>Clear policies, hard constraints</td><td>Complex patterns, generalisation</td></tr>
+                    <tr><td>Weak at</td><td>Rule explosion, new situations</td><td>Bias, drift, dependence on data quality</td></tr>
+                    <tr><td>Examples</td><td>Expert systems, business rule engines</td><td>Gradient boosting, neural networks, foundation models</td></tr>
+                </tbody>
+            </table>
+            <div class="sub-section">
+                <h3 class="sub-point-1">Hybrid AI</h3>
+                <p>A credit system can let a model score the risk, let a rule engine enforce legal and policy conditions, and send uncertain cases to a person. Test the model, the rules, and how they interact.</p>
+            </div>
+            <div class="sub-section">
+                <h3 class="sub-point-1">CAIO lens</h3>
+                <ul class="outline-list">
+                    <li><strong>Rules</strong> when the logic is stable, clear and must be auditable.</li>
+                    <li><strong>Data-driven</strong> when patterns are hard to write as rules and there is enough good data to evaluate.</li>
+                    <li><strong>Hybrid</strong> when you need both flexibility and policy control. It is not automatically better; it costs more to run.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">The Two AI Winters</h2>
+            <p class="intro-text">Research never fully stopped, but money and trust did. <sup><a href="#ref-1">[1]</a></sup></p>
+            <table class="content-table">
+                <thead>
+                    <tr><th></th><th>First winter (1974–1980)</th><th>Second winter (1987–1993)</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Hope</td><td>Symbolic AI, reasoning, machine translation</td><td>A commercial boom in expert systems and Lisp machines</td></tr>
+                    <tr><td>What went wrong</td><td>Limited computing power and combinatorial explosion; the Lighthill Report (1973) led to funding cuts</td><td>Knowledge bases were costly to build and maintain; cheaper general hardware replaced Lisp machines</td></tr>
+                    <tr><td>What came next</td><td>Expert systems in the 1980s</td><td>Statistical machine learning in the 1990s, later deep learning</td></tr>
+                </tbody>
+            </table>
+            <div class="sub-section">
+                <h3 class="sub-point-1">The pattern</h3>
+                <p>Expectations rise → investment rises → results fall short → trust and funding drop. It is a pattern, not a law; a third winter is neither proven nor ruled out.</p>
+            </div>
+            <div class="sub-section">
+                <h3 class="sub-point-1">CAIO lens</h3>
+                <ul class="outline-list">
+                    <li>Manage expectations: label every project as demo, proof of concept or production-ready.</li>
+                    <li>Measure value with business KPIs, a baseline, ROI and TCO, not only model benchmarks.</li>
+                    <li>Fund in stages with clear stop criteria.</li>
+                    <li>Keep data, evaluation and governance strong, and design so the model can be swapped, to avoid betting on one wave.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">Don't Confuse</h2>
+            <ul class="outline-list">
+                <li><strong>Rule-based AI vs. any if/else code:</strong> rule-based AI represents knowledge explicitly and reasons over it; ordinary branching code is not automatically AI.</li>
+                <li><strong>Data-driven AI vs. deep learning:</strong> deep learning is one kind of data-driven AI, not all of it.</li>
+                <li><strong>Deterministic vs. rule-based:</strong> a trained model can also give the same output every time; determinism does not separate the two approaches.</li>
+            </ul>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">Check Yourself</h2>
+            <ol class="outline-list">
+                <li>Which AI era does an organisation you know resemble most (symbolic, machine learning, deep learning or generative)? What does that say about its readiness?</li>
+                <li>If a process already has stable, complete rules, what would replacing them with an LLM add, apart from cost and risk?</li>
+                <li>If the AI budget were cut by half tomorrow, which use cases would still deserve funding, and on what evidence?</li>
+            </ol>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">References</h2>
+            <ol class="outline-list">
+                <li id="ref-1">Actuaries Institute. <em>History of AI Winters</em>. Gives the dates of both winters, the role of the Lighthill Report and the collapse of the Lisp-machine market. <a href="https://www.actuaries.asn.au/research-analysis/history-of-ai-winters" rel="noopener noreferrer" target="_blank">Read the original</a>.</li>
+            </ol>
+        </section>
+
+        <p class="helper-text"><a href="01-caio-role.html">← Module 1 · The CAIO Role</a> · Next: <a href="03-how-models-learn.html">Module 3 · How Models Learn →</a></p>
+    </article>
+
+    <script src="../../pages-scripts.js"></script>
+</body>
+</html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Scaling and Adoption - My Personal Planet</title>
+    <link rel="stylesheet" href="../../pages-styles.css">
+    <link rel="stylesheet" href="../../diagram-styles.css">
+</head>
+<body>
+    <article class="content-article">
+        <header class="article-header">
+            <h1 class="page-title">Module 6 · Scaling and Adoption</h1>
+            <p class="page-subtitle">Deploying AI is a technical problem; getting people to use it well is an organisational one.</p>
+            <p class="page-meta">Published: <time datetime="2026-12-13">December 13, 2026</time></p>
+        </header>
+
+        <div class="summary-box">
+            <p>In one minute</p>
+            <ul class="outline-list">
+                <li><strong>Enterprise-scale AI</strong> means running AI across many business units with the right reliability, security and economics.</li>
+                <li>Scaling is about organisation, data, architecture and governance, not only more compute.</li>
+                <li><strong>Diffusion of innovations</strong> explains how a new tool spreads through a group over time, from innovators to laggards. <sup><a href="#ref-1">[1]</a></sup></li>
+                <li><strong>Maturity models</strong> show what to do first and what is holding the organisation back.</li>
+                <li>Count active use and realised value, not licences issued or pilots started.</li>
+            </ul>
+        </div>
+
+        <section class="content-section">
+            <h2 class="main-point">Enterprise-scale AI</h2>
+            <p class="intro-text">A shared platform lets many departments reuse identity, data permissions, components and evaluation instead of each building its own.</p>
+            <figure class="tool-diagram">
+                <svg role="img" aria-label="A reference architecture in four stacked layers, from top to bottom: business applications and AI use cases; API gateway, orchestration and access control; model serving, RAG, evaluation and guardrails; data platform, model registry and compute. A vertical band on the right marks governance, security, observability and FinOps as cutting across all layers." viewBox="0 0 1120 290">
+                    <rect class="node" x="30" y="20" width="790" height="52" rx="10"></rect>
+                    <text x="425" y="46">Business applications · AI use cases</text>
+                    <rect class="node" x="30" y="84" width="790" height="52" rx="10"></rect>
+                    <text x="425" y="110">API gateway · Orchestration · Access control</text>
+                    <rect class="node" x="30" y="148" width="790" height="52" rx="10"></rect>
+                    <text x="425" y="174">Model serving · RAG · Evaluation · Guardrails</text>
+                    <rect class="node" x="30" y="212" width="790" height="52" rx="10"></rect>
+                    <text x="425" y="238">Data platform · Model registry · Compute</text>
+                    <rect class="band" x="850" y="20" width="240" height="244" rx="10"></rect>
+                    <text x="970" y="60">Cross-cutting</text>
+                    <text class="small" x="970" y="110">Governance</text>
+                    <text class="small" x="970" y="140">Security</text>
+                    <text class="small" x="970" y="170">Observability</text>
+                    <text class="small" x="970" y="200">FinOps (cost)</text>
+                </svg>
+                <figcaption><strong>Figure 1.</strong> Use cases change often and sit on top; the layers below are shared, so they are built once and reused.</figcaption>
+            </figure>
+            <div class="sub-section">
+                <h3 class="sub-point-1">The use-case lifecycle</h3>
+                <p>Intake → prioritisation → pilot → evaluation → production rollout → monitoring → improvement or retirement.</p>
+            </div>
+            <div class="sub-section">
+                <h3 class="sub-point-1">CAIO lens</h3>
+                <ul class="outline-list">
+                    <li>Prioritise by business value, feasibility and risk.</li>
+                    <li>Choose a central or federated operating model that fits the organisation.</li>
+                    <li>Measure ROI as realised benefit minus full lifecycle cost. Many proofs of concept are not the same as adoption.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">Diffusion of Innovations</h2>
+            <p class="intro-text">Everett Rogers' theory of how an innovation is communicated and adopted over time in a social system. It is about adoption, not about diffusion models in generative AI.</p>
+            <table class="content-table">
+                <thead>
+                    <tr><th>Adopter group</th><th>Share (theoretical)</th><th>What they need</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Innovators</td><td>2.5%</td><td>Freedom to experiment, tolerance of uncertainty</td></tr>
+                    <tr><td>Early adopters</td><td>13.5%</td><td>Early sight of value; they are respected and influence others</td></tr>
+                    <tr><td>Early majority</td><td>34%</td><td>Evidence that it works and a reliable process</td></tr>
+                    <tr><td>Late majority</td><td>34%</td><td>Wide use already, plus support</td></tr>
+                    <tr><td>Laggards</td><td>16%</td><td>Often limited resources or different needs</td></tr>
+                </tbody>
+            </table>
+            <p>The shares describe relative adoption time, not a forecast for any company. New adopters per period form a bell curve; the cumulative total forms an S-curve.</p>
+            <div class="sub-section">
+                <h3 class="sub-point-1">Five attributes that speed adoption</h3>
+                <ul class="outline-list">
+                    <li><strong>Relative advantage:</strong> better than the current way.</li>
+                    <li><strong>Compatibility:</strong> fits existing needs, values and processes.</li>
+                    <li><strong>Complexity:</strong> easy to understand and use (lower is better).</li>
+                    <li><strong>Trialability:</strong> can be tried on a small scale.</li>
+                    <li><strong>Observability:</strong> results are easy to see.</li>
+                </ul>
+            </div>
+            <div class="sub-section">
+                <h3 class="sub-point-1">The decision process</h3>
+                <p>Knowledge → persuasion → decision → implementation → confirmation. Adoption is not guaranteed; people can reject a tool or stop using it.</p>
+            </div>
+            <div class="sub-section">
+                <h3 class="sub-point-1">Example: rolling out an AI copilot</h3>
+                <p>Start with an early-adopter group in a safe setting. Measure quality and time saved. Use the verified results to persuade the next groups. Build the tool into the workflow and add training, support and governance. Track active use, task success, realised value and incidents.</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">Maturity Models</h2>
+            <p class="intro-text">A maturity model scores an organisation's AI capability across several dimensions and stages, so the roadmap can be built on a diagnosis rather than a wish list.</p>
+            <ul class="outline-list">
+                <li><strong>Prioritisation:</strong> it answers "what should we do first to get the most value from AI?"</li>
+                <li><strong>Finding impediments:</strong> it answers "what is stopping us from getting that value?"</li>
+                <li>The model only diagnoses. Maturity improves through an action plan, owners and execution.</li>
+            </ul>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">Don't Confuse</h2>
+            <ul class="outline-list">
+                <li><strong>Deployment vs. adoption:</strong> a tool can be live for everyone and still unused.</li>
+                <li><strong>Diffusion of innovations vs. diffusion models:</strong> one is adoption theory, the other an image-generation technique.</li>
+                <li><strong>Diagnosis vs. improvement:</strong> a maturity score shows the gap; it does not close it.</li>
+            </ul>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">Check Yourself</h2>
+            <ol class="outline-list">
+                <li>Describe one key difference between early adopters and the early majority.</li>
+                <li>List two actions a CAIO can take to speed the spread of AI in an organisation.</li>
+                <li>Why does "frictionless intelligence" encourage AI diffusion inside an organisation?</li>
+                <li>Why should a CAIO diagnose AI maturity "without blame"?</li>
+                <li>If staff do not use an AI tool, is the cause missing skills, missing trust, a poor fit with the process, or a tool that adds no value? How would you find out?</li>
+            </ol>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">References</h2>
+            <ol class="outline-list">
+                <li id="ref-1">Rogers, E. M. (2003). <em>Diffusion of Innovations</em> (5th ed.). Free Press. First published 1962. The source of the adopter categories, the five perceived attributes and the innovation-decision process used in this module.</li>
+            </ol>
+        </section>
+
+        <p class="helper-text"><a href="05-trends-and-deployment-choices.html">← Module 5 · Trends and Deployment Choices</a> · Next: <a href="07-ai-risk-three-layers.html">Module 7 · The Three Layers of AI Risk →</a></p>
+    </article>
+
+    <script src="../../pages-scripts.js"></script>
+</body>
+</html>

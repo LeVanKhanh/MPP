@@ -22,7 +22,7 @@
         <header class="article-header">
             <h1 class="page-title">AI Terminologies</h1>
             <p class="page-subtitle">A practical reference for AI, LLM, agentic AI, and organisational adoption concepts.</p>
-            <p class="page-meta">Updated: <time datetime="2026-07-04">July 4, 2026</time></p>
+            <p class="page-meta">Updated: <time datetime="2026-12-13">December 13, 2026</time></p>
         </header>
 
         <section class="content-section">
@@ -518,6 +518,246 @@
         </section>
 
         <section class="content-section">
+            <h2 class="main-point">Chief AI Officer Program Concepts</h2>
+            <p class="intro-text">Terms from the <a href="../chief-ai-officer-program/00-overview.html">Chief AI Officer Program</a> study notes that are not covered above. Each card links to the module that explains it in context.</p>
+            <div class="sub-section term-card">
+                <h3 class="sub-point-1">CAIO — Chief AI Officer</h3>
+                <dl class="term-details">
+                    <dt>Definition</dt><dd>The senior leader who sets AI strategy, coordinates AI capabilities and drives business value from AI across the organisation; the scope of authority depends on the organisation.</dd>
+                    <dt>Why</dt><dd>AI decisions cut across technology, data, security, legal and business units; without one coordinating owner, value and risk are managed in pieces.</dd>
+                    <dt>When</dt><dd>Relevant once AI moves beyond isolated pilots and needs a portfolio, shared platforms and enterprise governance.</dd>
+                    <dt>How to use it</dt><dd>Write down decision rights for each use case: who proposes, who approves, and who is accountable for the outcome. Judge the role on verified value and controlled risk, not on the number of models deployed.</dd>
+                    <dt>Study module</dt><dd><a href="../chief-ai-officer-program/01-caio-role.html">Module 1 · The CAIO Role</a></dd>
+                </dl>
+            </div>
+            <div class="sub-section term-card">
+                <h3 class="sub-point-1">Rule-based AI, Data-driven AI, and Hybrid AI</h3>
+                <dl class="term-details">
+                    <dt>Definition</dt><dd>Rule-based AI reasons with explicit rules and knowledge written by experts. Data-driven AI learns patterns from data. Hybrid AI combines both, for example a model that scores risk and a rule engine that enforces policy.</dd>
+                    <dt>Why</dt><dd>Each approach fails differently: rules break on new situations and grow unmanageable; learned models drift and inherit bias from data.</dd>
+                    <dt>When</dt><dd>Rules for stable, auditable logic; data-driven for patterns too complex to write down; hybrid when both flexibility and hard policy limits are needed.</dd>
+                    <dt>How to use it</dt><dd>In a credit workflow, let a model estimate risk, let rules check legal conditions, and route uncertain cases to a person. Test the model, the rules and their interaction.</dd>
+                    <dt>Documents / source</dt><dd><a href="https://www.deeplearningbook.org/contents/intro.html" target="_blank" rel="noopener noreferrer">Goodfellow, Bengio and Courville, Deep Learning, Chapter 1</a></dd>
+                    <dt>Study module</dt><dd><a href="../chief-ai-officer-program/02-ai-paradigms-and-history.html">Module 2 · AI Paradigms and History</a></dd>
+                </dl>
+            </div>
+            <div class="sub-section term-card">
+                <h3 class="sub-point-1">AI Winter</h3>
+                <dl class="term-details">
+                    <dt>Definition</dt><dd>A period when trust and funding for AI fall because results miss expectations. The two usually cited are 1974–1980 and 1987–1993.</dd>
+                    <dt>Why</dt><dd>It is the historical evidence that the gap between promise and delivery is a strategic risk, not only a technical one.</dd>
+                    <dt>When</dt><dd>Use it when setting expectations for an AI portfolio or arguing for staged funding.</dd>
+                    <dt>How to use it</dt><dd>Label each initiative as demo, proof of concept or production-ready, fund in stages with stop criteria, and report realised value against a baseline.</dd>
+                    <dt>Documents / source</dt><dd><a href="https://www.actuaries.asn.au/research-analysis/history-of-ai-winters" target="_blank" rel="noopener noreferrer">Actuaries Institute, History of AI Winters</a></dd>
+                    <dt>Study module</dt><dd><a href="../chief-ai-officer-program/02-ai-paradigms-and-history.html">Module 2 · AI Paradigms and History</a></dd>
+                </dl>
+            </div>
+            <div class="sub-section term-card">
+                <h3 class="sub-point-1">Neural Network</h3>
+                <dl class="term-details">
+                    <dt>Definition</dt><dd>A model made of layers of simple units with learnable weights and biases; each unit computes a weighted sum and passes it through a non-linear activation.</dd>
+                    <dt>Why</dt><dd>Stacked non-linear layers can represent relationships that are hard to express as rules or simple formulas.</dd>
+                    <dt>When</dt><dd>Use it for images, audio, language and other complex data; for tabular data, compare it with simpler models first.</dd>
+                    <dt>How to use it</dt><dd>Always benchmark against a simple baseline on quality, explainability, cost and latency before choosing a neural network.</dd>
+                    <dt>Documents / source</dt><dd><a href="https://www.deeplearningbook.org/" target="_blank" rel="noopener noreferrer">Goodfellow, Bengio and Courville, Deep Learning</a></dd>
+                    <dt>Study module</dt><dd><a href="../chief-ai-officer-program/03-how-models-learn.html">Module 3 · How Models Learn</a></dd>
+                </dl>
+            </div>
+            <div class="sub-section term-card">
+                <h3 class="sub-point-1">Backpropagation</h3>
+                <dl class="term-details">
+                    <dt>Definition</dt><dd>The algorithm that uses the chain rule to compute the gradient of the loss with respect to every weight, passing derivatives backwards through the network.</dd>
+                    <dt>Why</dt><dd>It makes training many-layered networks computationally practical.</dd>
+                    <dt>When</dt><dd>Used whenever a differentiable model is trained or fine-tuned.</dd>
+                    <dt>How to use it</dt><dd>Keep it apart from the optimizer: backpropagation computes the gradient; gradient descent or another optimizer uses it to update the weights.</dd>
+                    <dt>Documents / source</dt><dd><a href="https://www.nature.com/articles/323533a0" target="_blank" rel="noopener noreferrer">Rumelhart, Hinton and Williams (1986), Nature</a></dd>
+                    <dt>Study module</dt><dd><a href="../chief-ai-officer-program/03-how-models-learn.html">Module 3 · How Models Learn</a></dd>
+                </dl>
+            </div>
+            <div class="sub-section term-card">
+                <h3 class="sub-point-1">Deep Learning</h3>
+                <dl class="term-details">
+                    <dt>Definition</dt><dd>The branch of machine learning that uses many-layered neural networks to learn representations of data.</dd>
+                    <dt>Why</dt><dd>It learns useful features directly from raw data instead of relying only on hand-made features.</dd>
+                    <dt>When</dt><dd>Speech, vision, translation, recommendation and language models; less often the best choice for small tabular datasets.</dd>
+                    <dt>How to use it</dt><dd>Check data readiness, compute budget, maintainability and explainability before committing. Remember that generative AI is one use of deep learning, not all of it.</dd>
+                    <dt>Documents / source</dt><dd><a href="https://www.deeplearningbook.org/" target="_blank" rel="noopener noreferrer">Goodfellow, Bengio and Courville, Deep Learning</a></dd>
+                    <dt>Study module</dt><dd><a href="../chief-ai-officer-program/03-how-models-learn.html">Module 3 · How Models Learn</a></dd>
+                </dl>
+            </div>
+            <div class="sub-section term-card">
+                <h3 class="sub-point-1">Quantization and Distillation</h3>
+                <dl class="term-details">
+                    <dt>Definition</dt><dd>Two ways to make a model cheaper to run. Quantization stores weights and activations with fewer bits. Distillation trains a smaller "student" model to imitate a larger "teacher".</dd>
+                    <dt>Why</dt><dd>Inference cost, memory and latency often decide whether a use case is affordable at scale.</dd>
+                    <dt>When</dt><dd>When serving cost or device limits (for example edge hardware) matter more than the last few points of quality.</dd>
+                    <dt>How to use it</dt><dd>Benchmark the compressed model on the real task: quality, p95 latency, throughput and cost per request, against the original.</dd>
+                    <dt>Documents / source</dt><dd><a href="https://arxiv.org/abs/1503.02531" target="_blank" rel="noopener noreferrer">Hinton, Vinyals and Dean (2015), Distilling the Knowledge in a Neural Network</a></dd>
+                    <dt>Study module</dt><dd><a href="../chief-ai-officer-program/03-how-models-learn.html">Module 3 · How Models Learn</a></dd>
+                </dl>
+            </div>
+            <div class="sub-section term-card">
+                <h3 class="sub-point-1">Foundation Model</h3>
+                <dl class="term-details">
+                    <dt>Definition</dt><dd>A model trained on broad data, usually at large scale, that can be adapted to many downstream tasks through prompting, fine-tuning or retrieval.</dd>
+                    <dt>Why</dt><dd>One reusable model can serve many use cases, so most teams no longer need to train a model per task.</dd>
+                    <dt>When</dt><dd>Language-heavy or varied tasks such as search, extraction, summarisation and drafting. For narrow structured predictions, a task-specific model may still win.</dd>
+                    <dt>How to use it</dt><dd>Compare open-weight and proprietary options on licence, data residency, lock-in, quality and serving cost. Not every foundation model is an LLM or generative.</dd>
+                    <dt>Documents / source</dt><dd><a href="https://arxiv.org/abs/2108.07258" target="_blank" rel="noopener noreferrer">Bommasani et al. (2021), On the Opportunities and Risks of Foundation Models</a></dd>
+                    <dt>Study module</dt><dd><a href="../chief-ai-officer-program/04-foundation-models-and-generative-ai.html">Module 4 · Foundation Models and Generative AI</a></dd>
+                </dl>
+            </div>
+            <div class="sub-section term-card">
+                <h3 class="sub-point-1">Open-source AI vs. Open-weight AI</h3>
+                <dl class="term-details">
+                    <dt>Definition</dt><dd>Open-source AI grants the freedoms to use, study, modify and share the system. Open-weight AI publishes only the trained weights, often under a licence that limits use.</dd>
+                    <dt>Why</dt><dd>Downloadable weights look free, but the licence decides what you may actually do with them.</dd>
+                    <dt>When</dt><dd>When comparing self-hosted models with managed APIs, or checking a model for commercial use.</dd>
+                    <dt>How to use it</dt><dd>Check the licence for commercial use, modification and redistribution, then compare quality, TCO, data sovereignty and team skills against a managed option.</dd>
+                    <dt>Documents / source</dt><dd><a href="https://opensource.org/ai/open-source-ai-definition" target="_blank" rel="noopener noreferrer">Open Source Initiative, The Open Source AI Definition 1.0</a></dd>
+                    <dt>Study module</dt><dd><a href="../chief-ai-officer-program/05-trends-and-deployment-choices.html">Module 5 · Trends and Deployment Choices</a></dd>
+                </dl>
+            </div>
+            <div class="sub-section term-card">
+                <h3 class="sub-point-1">Edge AI</h3>
+                <dl class="term-details">
+                    <dt>Definition</dt><dd>Running AI inference at or near the source of data, such as a device, gateway or local server, rather than only in a central cloud.</dd>
+                    <dt>Why</dt><dd>It lowers latency and network traffic, works offline and keeps sensitive data local.</dd>
+                    <dt>When</dt><dd>Real-time or poorly connected settings: factory inspection, on-site cameras, predictive maintenance.</dd>
+                    <dt>How to use it</dt><dd>Compress the model for the device, plan safe updates and version control for every device, and keep a fallback when the model fails. Training can stay in the cloud.</dd>
+                    <dt>Study module</dt><dd><a href="../chief-ai-officer-program/05-trends-and-deployment-choices.html">Module 5 · Trends and Deployment Choices</a></dd>
+                </dl>
+            </div>
+            <div class="sub-section term-card">
+                <h3 class="sub-point-1">Quantum Computing Cloud</h3>
+                <dl class="term-details">
+                    <dt>Definition</dt><dd>Remote access through the cloud to quantum processors (QPUs) or simulators, usually combined with classical computing.</dd>
+                    <dt>Why</dt><dd>It removes the need to own quantum hardware in order to experiment.</dd>
+                    <dt>When</dt><dd>Research and proofs of concept in optimisation, molecular simulation or quantum machine learning, with clear success criteria.</dd>
+                    <dt>How to use it</dt><dd>Keep work in a sandbox and benchmark against classical baselines. A simulator runs on classical hardware and cannot prove quantum advantage.</dd>
+                    <dt>Study module</dt><dd><a href="../chief-ai-officer-program/05-trends-and-deployment-choices.html">Module 5 · Trends and Deployment Choices</a></dd>
+                </dl>
+            </div>
+            <div class="sub-section term-card">
+                <h3 class="sub-point-1">Diffusion of Innovations</h3>
+                <dl class="term-details">
+                    <dt>Definition</dt><dd>Everett Rogers' theory of how an innovation spreads over time through a social system, from innovators and early adopters to the majority and laggards.</dd>
+                    <dt>Why</dt><dd>Deploying an AI tool does not make people use it; adoption depends on perceived advantage, compatibility, complexity, trialability and observability.</dd>
+                    <dt>When</dt><dd>Planning the rollout of copilots, assistants or any AI tool across teams.</dd>
+                    <dt>How to use it</dt><dd>Start with early adopters, measure quality and time saved, use the verified results to persuade the early majority, and track active use rather than licences issued.</dd>
+                    <dt>Documents / source</dt><dd>Rogers, E. M. (2003). <em>Diffusion of Innovations</em> (5th ed.). Free Press.</dd>
+                    <dt>Study module</dt><dd><a href="../chief-ai-officer-program/06-scaling-and-adoption.html">Module 6 · Scaling and Adoption</a></dd>
+                </dl>
+            </div>
+            <div class="sub-section term-card">
+                <h3 class="sub-point-1">Prompt Injection</h3>
+                <dl class="term-details">
+                    <dt>Definition</dt><dd>Untrusted text, typed by a user or hidden in a document or web page, that makes an LLM application depart from its intended instructions.</dd>
+                    <dt>Why</dt><dd>When the model can call tools or read sensitive data, injected instructions can lead to leaks or harmful actions.</dd>
+                    <dt>When</dt><dd>Any LLM application that reads outside content, and above all agents with tools.</dd>
+                    <dt>How to use it</dt><dd>Treat the prompt as no security boundary: separate data from instructions, give tools least privilege, check permissions in the tool layer and require approval for sensitive actions.</dd>
+                    <dt>Documents / source</dt><dd><a href="https://genai.owasp.org/llm-top-10/" target="_blank" rel="noopener noreferrer">OWASP Top 10 for LLM Applications 2025</a></dd>
+                    <dt>Study module</dt><dd><a href="../chief-ai-officer-program/07-ai-risk-three-layers.html">Module 7 · The Three Layers of AI Risk</a></dd>
+                </dl>
+            </div>
+            <div class="sub-section term-card">
+                <h3 class="sub-point-1">Data Poisoning</h3>
+                <dl class="term-details">
+                    <dt>Definition</dt><dd>Deliberate manipulation of training or fine-tuning data to change how a model behaves.</dd>
+                    <dt>Why</dt><dd>A poisoned model can look normal in testing and fail, or behave as an attacker wants, in specific cases.</dd>
+                    <dt>When</dt><dd>Whenever training data comes from sources you do not fully control, such as user feedback or scraped content.</dd>
+                    <dt>How to use it</dt><dd>Track data provenance, restrict who can write to training data, and check data quality and integrity before each training run.</dd>
+                    <dt>Documents / source</dt><dd><a href="https://genai.owasp.org/llm-top-10/" target="_blank" rel="noopener noreferrer">OWASP Top 10 for LLM Applications 2025</a></dd>
+                    <dt>Study module</dt><dd><a href="../chief-ai-officer-program/07-ai-risk-three-layers.html">Module 7 · The Three Layers of AI Risk</a></dd>
+                </dl>
+            </div>
+            <div class="sub-section term-card">
+                <h3 class="sub-point-1">Model Drift</h3>
+                <dl class="term-details">
+                    <dt>Definition</dt><dd>A change over time that makes a model fit its operating environment less well, often caused by data drift (inputs change) or concept drift (the relationship being predicted changes).</dd>
+                    <dt>Why</dt><dd>A model that was accurate at launch can quietly lose quality as customers, markets or fraud patterns change.</dd>
+                    <dt>When</dt><dd>For every model in production; drift is change, and it does not always cause a measurable drop.</dd>
+                    <dt>How to use it</dt><dd>Monitor input distributions and quality on fresh ground truth, set alert thresholds, and retrain or roll back when the evidence calls for it.</dd>
+                    <dt>Study module</dt><dd><a href="../chief-ai-officer-program/07-ai-risk-three-layers.html">Module 7 · The Three Layers of AI Risk</a></dd>
+                </dl>
+            </div>
+            <div class="sub-section term-card">
+                <h3 class="sub-point-1">Overfitting vs. Data Leakage</h3>
+                <dl class="term-details">
+                    <dt>Definition</dt><dd>Overfitting: the model memorises training data, noise included, and generalises poorly. Data leakage: information that should not be available, such as future data or test labels, slips into training or evaluation.</dd>
+                    <dt>Why</dt><dd>Both make evaluation results look better than real-world performance.</dd>
+                    <dt>When</dt><dd>During model development and every time a model is evaluated or retrained.</dd>
+                    <dt>How to use it</dt><dd>Keep an independent test set split correctly by time and source, use regularisation and early stopping, and watch the gap between training and test scores.</dd>
+                    <dt>Documents / source</dt><dd><a href="https://www.deeplearningbook.org/" target="_blank" rel="noopener noreferrer">Goodfellow, Bengio and Courville, Deep Learning</a></dd>
+                    <dt>Study module</dt><dd><a href="../chief-ai-officer-program/07-ai-risk-three-layers.html">Module 7 · The Three Layers of AI Risk</a></dd>
+                </dl>
+            </div>
+            <div class="sub-section term-card">
+                <h3 class="sub-point-1">AI Risk Register</h3>
+                <dl class="term-details">
+                    <dt>Definition</dt><dd>A record of AI risks per use case, with the owner, likelihood, impact, controls and residual risk.</dd>
+                    <dt>Why</dt><dd>It puts technical, ethical and societal risks in one place where they can be reported, escalated and tracked.</dd>
+                    <dt>When</dt><dd>From intake of a use case through its retirement.</dd>
+                    <dt>How to use it</dt><dd>Teams record risks and evidence; risk, security and legal challenge them; anything beyond risk appetite is escalated to the right authority, which accepts or rejects the residual risk with a reason and a deadline.</dd>
+                    <dt>Documents / source</dt><dd><a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener noreferrer">NIST AI Risk Management Framework</a></dd>
+                    <dt>Study module</dt><dd><a href="../chief-ai-officer-program/08-governance-and-controls.html">Module 8 · Governance and Controls</a></dd>
+                </dl>
+            </div>
+            <div class="sub-section term-card">
+                <h3 class="sub-point-1">Red Teaming</h3>
+                <dl class="term-details">
+                    <dt>Definition</dt><dd>Authorised adversarial testing that looks for weaknesses and unsafe behaviour from an attacker's point of view.</dd>
+                    <dt>Why</dt><dd>Normal tests check expected use; red teaming finds what an attacker or careless user could make the system do.</dd>
+                    <dt>When</dt><dd>Before release and after material changes, especially for systems that use tools or hold sensitive data.</dd>
+                    <dt>How to use it</dt><dd>Test prompt injection and unauthorised access in a test environment, rate findings by severity, fix them and retest. Finding no issues does not prove the system safe.</dd>
+                    <dt>Study module</dt><dd><a href="../chief-ai-officer-program/08-governance-and-controls.html">Module 8 · Governance and Controls</a></dd>
+                </dl>
+            </div>
+            <div class="sub-section term-card">
+                <h3 class="sub-point-1">Model Cards and Datasheets</h3>
+                <dl class="term-details">
+                    <dt>Definition</dt><dd>Short standard documents: a model card states a model's intended use, limits and evaluation results; a datasheet states how a dataset was made, what it contains and what it should be used for.</dd>
+                    <dt>Why</dt><dd>They give approvers, auditors and users the evidence they need without reading the code.</dd>
+                    <dt>When</dt><dd>When selecting, approving or auditing a model or dataset.</dd>
+                    <dt>How to use it</dt><dd>Require both at the deployment gate, versioned with the model and data they describe.</dd>
+                    <dt>Documents / source</dt><dd><a href="https://arxiv.org/abs/1810.03993" target="_blank" rel="noopener noreferrer">Model Cards for Model Reporting</a>; <a href="https://arxiv.org/abs/1803.09010" target="_blank" rel="noopener noreferrer">Datasheets for Datasets</a></dd>
+                    <dt>Study module</dt><dd><a href="../chief-ai-officer-program/08-governance-and-controls.html">Module 8 · Governance and Controls</a></dd>
+                </dl>
+            </div>
+            <div class="sub-section term-card">
+                <h3 class="sub-point-1">Differential Privacy</h3>
+                <dl class="term-details">
+                    <dt>Definition</dt><dd>A mathematical guarantee that adding or removing any one person's data changes the output of an analysis or model only within a set limit, the privacy budget.</dd>
+                    <dt>Why</dt><dd>It protects individuals even against attackers with outside information, which removing names alone does not.</dd>
+                    <dt>When</dt><dd>Publishing statistics or training models on personal data where re-identification is a real risk.</dd>
+                    <dt>How to use it</dt><dd>Choose and record the privacy parameters, state who is protected, and measure the loss of accuracy it causes. It is not the same as anonymisation.</dd>
+                    <dt>Documents / source</dt><dd><a href="https://www.nist.gov/publications/guidelines-evaluating-differential-privacy-guarantees" target="_blank" rel="noopener noreferrer">NIST, Guidelines for Evaluating Differential Privacy Guarantees</a></dd>
+                    <dt>Study module</dt><dd><a href="../chief-ai-officer-program/08-governance-and-controls.html">Module 8 · Governance and Controls</a></dd>
+                </dl>
+            </div>
+            <div class="sub-section term-card">
+                <h3 class="sub-point-1">Deployment Gate</h3>
+                <dl class="term-details">
+                    <dt>Definition</dt><dd>A control point with go/no-go criteria that must be met before a system moves to the next stage or is released.</dd>
+                    <dt>Why</dt><dd>It turns test results and approvals into a decision that blocks release when evidence is missing.</dd>
+                    <dt>When</dt><dd>Before pilot, production and scale-up, and again after material changes to the model, data, prompts or tools.</dd>
+                    <dt>How to use it</dt><dd>Set criteria by risk tier, record the approver and residual risk, and log any exception with its authority, deadline and rollback condition. Passing a gate does not mean zero risk.</dd>
+                    <dt>Study module</dt><dd><a href="../chief-ai-officer-program/08-governance-and-controls.html">Module 8 · Governance and Controls</a></dd>
+                </dl>
+            </div>
+            <div class="sub-section term-card">
+                <h3 class="sub-point-1">Ethics by Design</h3>
+                <dl class="term-details">
+                    <dt>Definition</dt><dd>Building ethical, privacy, fairness and safety requirements into an AI system from the idea stage, with checkpoints at every stage of its lifecycle.</dd>
+                    <dt>Why</dt><dd>Problems found just before release are the hardest and most expensive to fix, and business pressure is highest then.</dd>
+                    <dt>When</dt><dd>For every AI use case that affects people, scaled to its risk tier.</dd>
+                    <dt>How to use it</dt><dd>Give each stage a checkpoint with criteria, evidence and an owner; include affected stakeholders; and make sure their feedback can change the design or stop the release.</dd>
+                    <dt>Study module</dt><dd><a href="../chief-ai-officer-program/08-governance-and-controls.html">Module 8 · Governance and Controls</a></dd>
+                </dl>
+            </div>
+        </section>
+
+        <section class="content-section">
             <h2 class="main-point">Study sequence</h2>
             <div class="summary-box">
                 <ol class="outline-list">
@@ -525,6 +765,7 @@
                     <li>Build reliable knowledge experiences: embeddings, vector databases, RAG, guardrails, and evaluation.</li>
                     <li>Add action carefully: workflow automation, MCP, agents, approval gates, and security controls.</li>
                     <li>Scale responsibly: governance, adoption, risk management, accountable ownership, cost management, and maturity planning.</li>
+                    <li>Lead it: follow the <a href="../chief-ai-officer-program/00-overview.html">Chief AI Officer Program</a> roadmap to connect these terms to strategy, value and risk decisions.</li>
                 </ol>
             </div>
         </section>

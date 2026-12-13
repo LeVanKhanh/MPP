@@ -69,3 +69,24 @@ Waiting for the author's decision:
 - **Section order of article 8.** The model in the raw notes is `Product boundary → Team boundary → Technical boundary → Coordination mechanism → Scaling framework`, but the article puts the part "One Product or many Products" after the four ways of handling.
 - **"Case Mars" in article 7.** The paragraph on the chain Testing Agent → Support Agent → Development Agent → Spec Agent is written as a general pattern, marked `<!-- CẦN XÁC MINH -->` ("needs verification"), waiting for the author to supply the real details.
 - **Link between articles 4 and 9.** Article 9 sits at the level of organisational conditions; the "manager accountability" part of article 4 (feedback quality, opportunity allocation, support plan, fair calibration) has no cross-link to article 9 yet.
+
+---
+
+## Chief AI Officer Program
+
+Folder: `pages/information-technology/chief-ai-officer-program/`. Page frame as in `study-notes.md`.
+
+| Convention | Settled |
+|---|---|
+| Language | English only, the author's decision: the subject is learned in English. No `-vn.html` files |
+| Files | `00-overview.html` (hub), `01`-`08` modules, `09-review-questions.html` |
+| Roadmap stages | Stage 1 The Role (M1), Stage 2 The Technology (M2-M5), Stage 3 Scale & Adopt (M6), Stage 4 Risk & Govern (M7-M8); M9 reviews all four, used after each stage |
+| Role lens | Every module has at least one `CAIO lens`: what a Chief AI Officer decides or asks about the topic |
+| Menu | A folder group inside the `AI` group: `Chief AI Officer Program` / `Chương Trình Chief AI Officer`. Overview entry first, `hash: "#/caio-program"`; modules `#/caio-NN-<slug>` in reading order. Both menu files route to the English files; `main-menu-vn.js` has Vietnamese titles |
+| Glossary and resources | Terms go to the `Chief AI Officer Program Concepts` section of `pages/information-technology/ai/terminologies.html`, each card with a `Study module` entry. Standards and key papers go to the `Frameworks, Standards and Key Papers` section of `pages/information-technology/ai/resources.html` |
+| Source | The author's course knowledge base. Course review questions are reworded; the author's own answers are not published. The one sample answer (benefits of maturity models, Q12 in the source) comes from the refined answer in the source |
+
+Waiting for the author's decision:
+
+- **Course framework in the maturity-dimensions question (Q13 in the source).** The source does not name the maturity dimensions of the course framework, so the question says "the framework used in your course". Name them if the author supplies the course material.
+- **Series dictionary.** The folder has no `domain-ubiquitous-language.md` yet; create it in English (`study-notes.md` section 3) when the series is next edited.

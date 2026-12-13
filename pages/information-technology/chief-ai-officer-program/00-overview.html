@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Chief AI Officer Program - My Personal Planet</title>
+    <link rel="stylesheet" href="../../pages-styles.css">
+    <link rel="stylesheet" href="../../diagram-styles.css">
+</head>
+<body>
+    <article class="content-article">
+        <header class="article-header">
+            <h1 class="page-title">Chief AI Officer Program</h1>
+            <p class="page-subtitle">Study notes in nine short modules: what a CAIO does, how AI works, how it scales, and how its risks are governed.</p>
+            <p class="page-meta">Updated: <time datetime="2026-12-13">December 13, 2026</time></p>
+        </header>
+
+        <section class="content-section">
+            <h2 class="main-point">How to Use These Notes</h2>
+            <p class="intro-text">Each module covers a few related topics and keeps to the same layout, so you always know where to look.</p>
+            <div class="summary-box">
+                <ul class="outline-list">
+                    <li><strong>In one minute:</strong> the key ideas of the module. Read this first, and again before an exam.</li>
+                    <li><strong>Topic sections:</strong> a short definition, the core points, and the <em>CAIO lens</em>, which asks what a leader should decide or measure.</li>
+                    <li><strong>Don't confuse:</strong> pairs of terms that are easy to mix up.</li>
+                    <li><strong>Check yourself:</strong> two or three questions. Answer them aloud in your own words before moving on.</li>
+                </ul>
+            </div>
+            <p>Practice thread: pick one real workflow you know, such as handling customer emails, and apply every module to it. By the end you should be able to say whether that workflow is worth scaling, redesigning or stopping, and why.</p>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">Roadmap</h2>
+            <p class="intro-text">Four stages, from the role to the risks. Do them in order; the review questions in Module 9 can be used after each stage.</p>
+            <figure class="tool-diagram">
+                <svg role="img" aria-label="A roadmap of four stages in order. Stage 1, the role, holds Module 1. Stage 2, the technology, holds Modules 2 to 5. Stage 3, scale and adoption, holds Module 6. Stage 4, risk and governance, holds Modules 7 and 8. A band under all four stages shows Module 9, review questions, used after each stage." viewBox="0 0 1120 380">
+                    <defs>
+                        <marker id="roadmap-arrow" markerWidth="10" markerHeight="10" markerUnits="strokeWidth" orient="auto" refX="9" refY="3">
+                            <path d="M0,0 L0,6 L9,3 z" fill="currentColor"></path>
+                        </marker>
+                    </defs>
+
+                    <rect class="node-alert" x="20" y="30" width="240" height="64" rx="12"></rect>
+                    <text x="140" y="54">Stage 1 · The Role</text>
+                    <text class="small" x="140" y="76">Why a CAIO exists</text>
+
+                    <rect class="node-alert" x="300" y="30" width="240" height="64" rx="12"></rect>
+                    <text x="420" y="54">Stage 2 · The Technology</text>
+                    <text class="small" x="420" y="76">What AI can and cannot do</text>
+
+                    <rect class="node-alert" x="580" y="30" width="240" height="64" rx="12"></rect>
+                    <text x="700" y="54">Stage 3 · Scale &amp; Adopt</text>
+                    <text class="small" x="700" y="76">From pilot to everyday use</text>
+
+                    <rect class="node-alert" x="860" y="30" width="240" height="64" rx="12"></rect>
+                    <text x="980" y="54">Stage 4 · Risk &amp; Govern</text>
+                    <text class="small" x="980" y="76">Keep value safe and fair</text>
+
+                    <path class="arrow" d="M260 62 H296" marker-end="url(#roadmap-arrow)"></path>
+                    <path class="arrow" d="M540 62 H576" marker-end="url(#roadmap-arrow)"></path>
+                    <path class="arrow" d="M820 62 H856" marker-end="url(#roadmap-arrow)"></path>
+
+                    <rect class="node" x="35" y="120" width="210" height="38" rx="8"></rect>
+                    <text x="140" y="139">1 · The CAIO Role</text>
+
+                    <rect class="node" x="315" y="120" width="210" height="38" rx="8"></rect>
+                    <text x="420" y="139">2 · Paradigms &amp; History</text>
+                    <rect class="node" x="315" y="166" width="210" height="38" rx="8"></rect>
+                    <text x="420" y="185">3 · How Models Learn</text>
+                    <rect class="node" x="315" y="212" width="210" height="38" rx="8"></rect>
+                    <text x="420" y="231">4 · Foundation Models</text>
+                    <rect class="node" x="315" y="258" width="210" height="38" rx="8"></rect>
+                    <text x="420" y="277">5 · Trends &amp; Deployment</text>
+
+                    <rect class="node" x="595" y="120" width="210" height="38" rx="8"></rect>
+                    <text x="700" y="139">6 · Scaling &amp; Adoption</text>
+
+                    <rect class="node" x="875" y="120" width="210" height="38" rx="8"></rect>
+                    <text x="980" y="139">7 · Three Layers of Risk</text>
+                    <rect class="node" x="875" y="166" width="210" height="38" rx="8"></rect>
+                    <text x="980" y="185">8 · Governance &amp; Controls</text>
+
+                    <rect class="band" x="20" y="322" width="1080" height="40" rx="10"></rect>
+                    <text x="560" y="342">9 · Review Questions: practise after each stage</text>
+                </svg>
+                <figcaption><strong>Figure 1.</strong> Stage 2 is the longest because a CAIO must judge technical claims without building the models; the other stages are short but carry most of the leadership decisions.</figcaption>
+            </figure>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">Mind Map</h2>
+            <p class="intro-text">The whole program on one page. Use it to recall where a topic belongs before you open its module.</p>
+            <figure class="tool-diagram">
+                <svg role="img" aria-label="A mind map with Chief AI Officer at the centre and four branches. Role: responsibilities, decision rights, and success measured as verified value. Technology: paradigms and history, how models learn, foundation models and generative AI, trends and deployment. Scale and adopt: enterprise AI platform, diffusion of innovations, maturity models. Risk and govern: technical risks, ethical and societal risks, governance and escalation, controls and ethics by design." viewBox="0 0 1200 520">
+                    <rect class="node-alert" x="510" y="222" width="180" height="56" rx="14"></rect>
+                    <text x="600" y="250">Chief AI Officer</text>
+                    <text class="small" x="600" y="306">Value + Risk + People</text>
+
+                    <path class="arrow" d="M510 240 C480 240, 480 120, 455 120"></path>
+                    <path class="arrow" d="M510 262 C480 262, 480 380, 455 380"></path>
+                    <path class="arrow" d="M690 240 C720 240, 720 120, 745 120"></path>
+                    <path class="arrow" d="M690 262 C720 262, 720 380, 745 380"></path>
+
+                    <rect class="node" x="265" y="96" width="190" height="48" rx="10"></rect>
+                    <text x="360" y="120">Role · M1</text>
+                    <rect class="node" x="265" y="356" width="190" height="48" rx="10"></rect>
+                    <text x="360" y="380">Technology · M2–M5</text>
+                    <rect class="node" x="745" y="96" width="190" height="48" rx="10"></rect>
+                    <text x="840" y="120">Scale &amp; Adopt · M6</text>
+                    <rect class="node" x="745" y="356" width="190" height="48" rx="10"></rect>
+                    <text x="840" y="380">Risk &amp; Govern · M7–M8</text>
+
+                    <path class="arrow" d="M265 120 C248 120, 248 62, 230 62"></path>
+                    <path class="arrow" d="M265 120 H230"></path>
+                    <path class="arrow" d="M265 120 C248 120, 248 178, 230 178"></path>
+                    <rect class="ghost" x="10" y="44" width="220" height="36" rx="8"></rect>
+                    <text x="120" y="62">Responsibilities</text>
+                    <rect class="ghost" x="10" y="102" width="220" height="36" rx="8"></rect>
+                    <text x="120" y="120">Decision rights</text>
+                    <rect class="ghost" x="10" y="160" width="220" height="36" rx="8"></rect>
+                    <text x="120" y="178">Success = verified value</text>
+
+                    <path class="arrow" d="M265 380 C248 380, 248 302, 230 302"></path>
+                    <path class="arrow" d="M265 380 C248 380, 248 354, 230 354"></path>
+                    <path class="arrow" d="M265 380 C248 380, 248 406, 230 406"></path>
+                    <path class="arrow" d="M265 380 C248 380, 248 458, 230 458"></path>
+                    <rect class="ghost" x="10" y="284" width="220" height="36" rx="8"></rect>
+                    <text x="120" y="302">Paradigms &amp; history</text>
+                    <rect class="ghost" x="10" y="336" width="220" height="36" rx="8"></rect>
+                    <text x="120" y="354">How models learn</text>
+                    <rect class="ghost" x="10" y="388" width="220" height="36" rx="8"></rect>
+                    <text x="120" y="406">Foundation models &amp; GenAI</text>
+                    <rect class="ghost" x="10" y="440" width="220" height="36" rx="8"></rect>
+                    <text x="120" y="458">Trends &amp; deployment</text>
+
+                    <path class="arrow" d="M935 120 C952 120, 952 62, 970 62"></path>
+                    <path class="arrow" d="M935 120 H970"></path>
+                    <path class="arrow" d="M935 120 C952 120, 952 178, 970 178"></path>
+                    <rect class="ghost" x="970" y="44" width="220" height="36" rx="8"></rect>
+                    <text x="1080" y="62">Enterprise AI platform</text>
+                    <rect class="ghost" x="970" y="102" width="220" height="36" rx="8"></rect>
+                    <text x="1080" y="120">Diffusion of innovations</text>
+                    <rect class="ghost" x="970" y="160" width="220" height="36" rx="8"></rect>
+                    <text x="1080" y="178">Maturity models</text>
+
+                    <path class="arrow" d="M935 380 C952 380, 952 302, 970 302"></path>
+                    <path class="arrow" d="M935 380 C952 380, 952 354, 970 354"></path>
+                    <path class="arrow" d="M935 380 C952 380, 952 406, 970 406"></path>
+                    <path class="arrow" d="M935 380 C952 380, 952 458, 970 458"></path>
+                    <rect class="ghost" x="970" y="284" width="220" height="36" rx="8"></rect>
+                    <text x="1080" y="302">Technical risks</text>
+                    <rect class="ghost" x="970" y="336" width="220" height="36" rx="8"></rect>
+                    <text x="1080" y="354">Ethical &amp; societal risks</text>
+                    <rect class="ghost" x="970" y="388" width="220" height="36" rx="8"></rect>
+                    <text x="1080" y="406">Governance &amp; escalation</text>
+                    <rect class="ghost" x="970" y="440" width="220" height="36" rx="8"></rect>
+                    <text x="1080" y="458">Controls &amp; ethics by design</text>
+                </svg>
+                <figcaption><strong>Figure 2.</strong> The left side asks what AI is and what the leader is for; the right side asks how to spread it and keep it safe. Most exam questions sit where the two sides meet.</figcaption>
+            </figure>
+            <div class="sub-section">
+                <h3 class="sub-point-1">The same map as a tree</h3>
+                <ul class="outline-list">
+                    <li>Artificial Intelligence
+                        <ul class="nested-list">
+                            <li>Rule-based (symbolic) AI, e.g. expert systems</li>
+                            <li>Machine Learning (data-driven AI)
+                                <ul class="nested-list">
+                                    <li>Deep Learning → deep neural networks → trained by backpropagation + an optimizer</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li>Foundation models ↔ Generative AI: they overlap, but neither contains the other.</li>
+                    <li>Responsible AI runs across the whole lifecycle, not only at release.</li>
+                    <li>Enterprise-scale AI = platform + people + process + governance.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">Modules</h2>
+            <p class="intro-text">Nine modules in reading order. Each takes about fifteen minutes.</p>
+            <ol class="numbered-outline">
+                <li><a href="01-caio-role.html"><strong>The CAIO Role</strong></a> &mdash; A CAIO is judged by verified business value delivered with controlled risk, not by how many models go live.</li>
+                <li><a href="02-ai-paradigms-and-history.html"><strong>AI Paradigms and History</strong></a> &mdash; Every AI approach is a trade-off, and the two AI winters show what happens when promises run ahead of delivery.</li>
+                <li><a href="03-how-models-learn.html"><strong>How Models Learn</strong></a> &mdash; Backpropagation finds the direction to improve; the optimizer takes the step; acceleration makes both affordable.</li>
+                <li><a href="04-foundation-models-and-generative-ai.html"><strong>Foundation Models and Generative AI</strong></a> &mdash; One reusable model, adapted to many tasks, can generate fluent answers without being able to check them.</li>
+                <li><a href="05-trends-and-deployment-choices.html"><strong>Trends and Deployment Choices</strong></a> &mdash; Open models, agents, edge and quantum each trade one kind of control for another, and they are not equally mature.</li>
+                <li><a href="06-scaling-and-adoption.html"><strong>Scaling and Adoption</strong></a> &mdash; Deploying AI is a technical problem; getting people to use it well is an organisational one.</li>
+                <li><a href="07-ai-risk-three-layers.html"><strong>The Three Layers of AI Risk</strong></a> &mdash; A system can pass every technical test and still be unfair to some people or erode public trust.</li>
+                <li><a href="08-governance-and-controls.html"><strong>Governance and Controls</strong></a> &mdash; Principles become real only as decision rights, evidence and gates, and passing a gate never means zero risk.</li>
+                <li><a href="09-review-questions.html"><strong>Review Questions</strong></a> &mdash; Answering from memory, then checking, fixes knowledge far better than reading the notes again.</li>
+            </ol>
+            <p>Related pages: <a href="../ai/terminologies.html">AI Terminologies</a> for definitions, and <a href="../ai/resources.html">AI Resources</a> for courses, frameworks and standards.</p>
+        </section>
+    </article>
+
+    <script src="../../pages-scripts.js"></script>
+</body>
+</html>

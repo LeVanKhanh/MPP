@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Foundation Models and Generative AI - My Personal Planet</title>
+    <link rel="stylesheet" href="../../pages-styles.css">
+</head>
+<body>
+    <article class="content-article">
+        <header class="article-header">
+            <h1 class="page-title">Module 4 · Foundation Models and Generative AI</h1>
+            <p class="page-subtitle">One reusable model, adapted to many tasks, can generate fluent answers without being able to check them.</p>
+            <p class="page-meta">Updated: <time datetime="2026-12-13">December 13, 2026</time></p>
+        </header>
+
+        <div class="summary-box">
+            <p>In one minute</p>
+            <ul class="outline-list">
+                <li><strong>Generative AI</strong> learns the patterns of data and creates new content: text, images, audio, code.</li>
+                <li>A <strong>foundation model</strong> is trained on broad data and then adapted to many downstream tasks. <sup><a href="#ref-1">[1]</a></sup></li>
+                <li>The key difference from traditional ML is <em>reuse across tasks</em>, not just size.</li>
+                <li><strong>Multimodal AI</strong> handles more than one kind of data, such as text plus images.</li>
+                <li>Generating content is not the same as verifying facts. Retrieval (RAG) helps but does not remove hallucination.</li>
+            </ul>
+        </div>
+
+        <section class="content-section">
+            <h2 class="main-point">Generative AI</h2>
+            <p class="intro-text">Core ideas: Transformer, token, embedding, prompting, autoregressive generation, diffusion, RAG, fine-tuning.</p>
+            <div class="sub-section">
+                <h3 class="sub-point-1">How an LLM generates text</h3>
+                <p>The prompt is split into tokens. The model predicts a probability for each possible next token, picks one, adds it to the text, and repeats. This describes autoregressive LLMs; image diffusion models, for example, work differently.</p>
+            </div>
+            <div class="sub-section">
+                <h3 class="sub-point-1">Enterprise uses</h3>
+                <p>Knowledge assistants, code assistants, document processing, customer support, content drafting.</p>
+            </div>
+            <div class="sub-section">
+                <h3 class="sub-point-1">CAIO lens</h3>
+                <p>Evaluate factual accuracy, hallucination, data leakage, copyright, cost per token and task quality. Treat every fluent answer as unverified until a source or a person confirms it.</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">Foundation Models</h2>
+            <p class="intro-text">Pretraining learns general representations; the model is then used or adapted in three main ways.</p>
+            <ul class="outline-list">
+                <li><strong>Prompting:</strong> give instructions and examples; the model is unchanged.</li>
+                <li><strong>Fine-tuning:</strong> train further on task data; the weights change.</li>
+                <li><strong>RAG (retrieval-augmented generation):</strong> fetch relevant documents and put them in the prompt; the weights do not change.</li>
+            </ul>
+            <div class="sub-section">
+                <h3 class="sub-point-1">CAIO lens</h3>
+                <p>Weigh open-weight against proprietary models: licence, data residency, vendor lock-in, quality, serving cost, and how easily you could switch provider. Most use cases do not need a model trained from scratch.</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">Foundation Models vs. Traditional ML</h2>
+            <p class="intro-text">"Traditional ML" here means a model built mainly for one task. Foundation models are machine learning too.</p>
+            <table class="content-table">
+                <thead>
+                    <tr><th></th><th>Task-specific ML</th><th>Foundation model</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Trained for</td><td>One task</td><td>Reusable representations for many tasks</td></tr>
+                    <tr><td>Data</td><td>Task data, often labelled</td><td>Broad, large, often self-supervised</td></tr>
+                    <tr><td>Adapted by</td><td>Training a model per task</td><td>Prompting, fine-tuning, adapters, or RAG at system level</td></tr>
+                    <tr><td>Cost</td><td>Usually cheaper for a narrow task</td><td>Costly to pretrain; reuse can lower the cost of each new use case</td></tr>
+                    <tr><td>Evaluated by</td><td>Precision, recall, AUC, MAE</td><td>Per-task metrics plus robustness, safety, groundedness</td></tr>
+                    <tr><td>Main risks</td><td>Drift, bias, overfitting</td><td>The same, plus hallucination and prompt injection</td></tr>
+                </tbody>
+            </table>
+            <div class="sub-section">
+                <h3 class="sub-point-1">Two examples</h3>
+                <ul class="outline-list">
+                    <li><strong>Credit scoring on structured data:</strong> logistic regression or gradient boosting often wins on cost, auditability and accuracy.</li>
+                    <li><strong>Company knowledge assistant:</strong> a language foundation model with RAG answers questions over documents without training a model from scratch.</li>
+                </ul>
+            </div>
+            <div class="sub-section">
+                <h3 class="sub-point-1">CAIO lens</h3>
+                <p>Choose by task fit, quality, latency, TCO, privacy, explainability and governance. The two can be combined: a traditional model predicts, a foundation model explains the result in plain language, and that explanation still needs checking.</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">Multimodal AI</h2>
+            <p class="intro-text">AI that processes, combines or generates several modalities: text, image, audio, video.</p>
+            <ul class="outline-list">
+                <li>Built from modality-specific encoders, shared embeddings and fusion (for example cross-attention). Not every model supports every modality.</li>
+                <li>Uses: reading invoices as text plus image, voice assistants, camera-based quality checks.</li>
+                <li><strong>CAIO lens:</strong> test quality for each modality and for the combination; control sensitive data, cost and latency.</li>
+            </ul>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">Don't Confuse</h2>
+            <ul class="outline-list">
+                <li><strong>Foundation model vs. LLM:</strong> an LLM is one kind of foundation model; some foundation models are not language models and not generative.</li>
+                <li><strong>RAG vs. fine-tuning:</strong> RAG supplies knowledge at answer time; fine-tuning changes the weights.</li>
+                <li><strong>Multimodal vs. generative:</strong> a system that only classifies images and text is multimodal but not generative.</li>
+                <li><strong>Transfer learning vs. foundation models:</strong> transfer learning existed long before; foundation models apply it at a much broader scale.</li>
+            </ul>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">Check Yourself</h2>
+            <ol class="outline-list">
+                <li>How do foundation models such as GPT or BERT change the way an organisation should approach AI deployment?</li>
+                <li>When would you choose RAG instead of fine-tuning? When would you combine them?</li>
+                <li>Name two organisational requirements for bringing generative AI into everyday workflows.</li>
+            </ol>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">References</h2>
+            <ol class="outline-list">
+                <li id="ref-1">Bommasani, R., et al. (2021). <em>On the Opportunities and Risks of Foundation Models</em>. Stanford CRFM. The report that named foundation models and set out their capabilities and risks. <a href="https://arxiv.org/abs/2108.07258" rel="noopener noreferrer" target="_blank">Read the original</a>.</li>
+            </ol>
+        </section>
+
+        <p class="helper-text"><a href="03-how-models-learn.html">← Module 3 · How Models Learn</a> · Next: <a href="05-trends-and-deployment-choices.html">Module 5 · Trends and Deployment Choices →</a></p>
+    </article>
+
+    <script src="../../pages-scripts.js"></script>
+</body>
+</html>

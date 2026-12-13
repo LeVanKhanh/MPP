@@ -6815,6 +6815,82 @@ var mainMenuVn = [
                 icon: "fas fa-folder",
                 subItems: [
                     {
+                        title: "Chương Trình Chief AI Officer",
+                        icon: "fas fa-folder",
+                        subItems: [
+                            {
+                                title: "Tổng Quan, Lộ Trình & Sơ Đồ Tư Duy",
+                                route: "pages/information-technology/chief-ai-officer-program/00-overview.html",
+                                hash: "#/caio-program",
+                                icon: "fas fa-file-alt",
+                                subItems: [],
+                            },
+                            {
+                                title: "1. Vai Trò Của CAIO",
+                                route: "pages/information-technology/chief-ai-officer-program/01-caio-role.html",
+                                hash: "#/caio-01-role",
+                                icon: "fas fa-file-alt",
+                                subItems: [],
+                            },
+                            {
+                                title: "2. Các Hướng Tiếp Cận AI và Lịch Sử",
+                                route: "pages/information-technology/chief-ai-officer-program/02-ai-paradigms-and-history.html",
+                                hash: "#/caio-02-paradigms-history",
+                                icon: "fas fa-file-alt",
+                                subItems: [],
+                            },
+                            {
+                                title: "3. Mô Hình Học Như Thế Nào",
+                                route: "pages/information-technology/chief-ai-officer-program/03-how-models-learn.html",
+                                hash: "#/caio-03-how-models-learn",
+                                icon: "fas fa-file-alt",
+                                subItems: [],
+                            },
+                            {
+                                title: "4. Foundation Model và Generative AI",
+                                route: "pages/information-technology/chief-ai-officer-program/04-foundation-models-and-generative-ai.html",
+                                hash: "#/caio-04-foundation-models-genai",
+                                icon: "fas fa-file-alt",
+                                subItems: [],
+                            },
+                            {
+                                title: "5. Xu Hướng và Lựa Chọn Triển Khai",
+                                route: "pages/information-technology/chief-ai-officer-program/05-trends-and-deployment-choices.html",
+                                hash: "#/caio-05-trends-deployment",
+                                icon: "fas fa-file-alt",
+                                subItems: [],
+                            },
+                            {
+                                title: "6. Mở Rộng và Lan Toả AI",
+                                route: "pages/information-technology/chief-ai-officer-program/06-scaling-and-adoption.html",
+                                hash: "#/caio-06-scaling-adoption",
+                                icon: "fas fa-file-alt",
+                                subItems: [],
+                            },
+                            {
+                                title: "7. Ba Lớp Rủi Ro AI",
+                                route: "pages/information-technology/chief-ai-officer-program/07-ai-risk-three-layers.html",
+                                hash: "#/caio-07-ai-risk",
+                                icon: "fas fa-file-alt",
+                                subItems: [],
+                            },
+                            {
+                                title: "8. Quản Trị và Kiểm Soát",
+                                route: "pages/information-technology/chief-ai-officer-program/08-governance-and-controls.html",
+                                hash: "#/caio-08-governance-controls",
+                                icon: "fas fa-file-alt",
+                                subItems: [],
+                            },
+                            {
+                                title: "9. Câu Hỏi Ôn Tập",
+                                route: "pages/information-technology/chief-ai-officer-program/09-review-questions.html",
+                                hash: "#/caio-09-review-questions",
+                                icon: "fas fa-file-alt",
+                                subItems: [],
+                            },
+                        ],
+                    },
+                    {
                         title: "Microsoft AI Transformation Leader",
                         icon: "fas fa-folder",
                         subItems: [

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Governance and Controls - My Personal Planet</title>
+    <link rel="stylesheet" href="../../pages-styles.css">
+    <link rel="stylesheet" href="../../diagram-styles.css">
+</head>
+<body>
+    <article class="content-article">
+        <header class="article-header">
+            <h1 class="page-title">Module 8 · Governance and Controls</h1>
+            <p class="page-subtitle">Principles become real only as decision rights, evidence and gates, and passing a gate never means zero risk.</p>
+            <p class="page-meta">Published: <time datetime="2026-12-13">December 13, 2026</time></p>
+        </header>
+
+        <div class="summary-box">
+            <p>In one minute</p>
+            <ul class="outline-list">
+                <li><strong>Responsible AI</strong> turns principles such as fairness, privacy and safety into technical controls and processes that can be checked.</li>
+                <li><strong>AI risk governance</strong> = clear decision rights + cross-functional alignment + evidence-based oversight + accountability.</li>
+                <li>Mitigation tools work in four groups: <strong>detect, document, mitigate, govern</strong>.</li>
+                <li><strong>Ethics by design</strong> builds checkpoints into every stage, from idea to operations, instead of one checklist before release.</li>
+                <li>A control that exists is not the same as a control that works.</li>
+            </ul>
+        </div>
+
+        <section class="content-section">
+            <h2 class="main-point">Responsible AI</h2>
+            <p class="intro-text">Designing, building, deploying and operating AI responsibly towards people, the organisation and society.</p>
+            <ul class="outline-list">
+                <li><strong>Principles:</strong> fairness, privacy, security, safety, transparency, explainability, accountability, reliability, human oversight.</li>
+                <li><strong>How it works:</strong> assess risk per use case → set required controls → test before release → approve → monitor → handle incidents and improve.</li>
+                <li><strong>Frameworks:</strong> the NIST AI RMF organises the work into four functions, Govern, Map, Measure and Manage <sup><a href="#ref-1">[1]</a></sup>; ISO/IEC 42001 specifies an AI management system that can be certified <sup><a href="#ref-2">[2]</a></sup>.</li>
+            </ul>
+            <div class="sub-section">
+                <h3 class="sub-point-1">CAIO lens</h3>
+                <p>Set risk tiers, keep a model inventory, name an owner for each system, define evaluation gates and an escalation path.</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">The CAIO's Role in Risk Governance</h2>
+            <p class="intro-text">The CAIO coordinates risk governance. It is not one person approving every risk alone.</p>
+            <table class="content-table">
+                <thead>
+                    <tr><th>Responsibility</th><th>Typical evidence</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Internal ethics framework: principles turned into testable requirements</td><td>AI policy, risk classification, impact assessment, release gates</td></tr>
+                    <tr><td>Governance board: a cross-functional group that reviews risks and exceptions</td><td>Charter, decision rights, decision log, independent challenge</td></tr>
+                    <tr><td>Risk reporting</td><td>Risk register, key risk indicator (KRI) dashboard, incident reports</td></tr>
+                    <tr><td>Risk escalation: moving an issue to whoever has the authority to act</td><td>Severity tiers, escalation matrix, response times, stop and rollback criteria</td></tr>
+                    <tr><td>Alignment of AI, security, compliance and business teams</td><td>RACI, shared controls, joint reviews</td></tr>
+                    <tr><td>Integrity and accountability</td><td>Honest reporting of limits and incidents, named owners, audit trails</td></tr>
+                </tbody>
+            </table>
+            <div class="sub-section">
+                <h3 class="sub-point-1">How it runs</h3>
+                <ol class="numbered-outline">
+                    <li>Product teams identify, assess and treat risks, and record evidence in the register.</li>
+                    <li>Security, privacy, legal, compliance and risk review or challenge, independently where needed.</li>
+                    <li>The CAIO coordinates, reports, and escalates what exceeds risk appetite or authority.</li>
+                    <li>The right authority decides to reduce, avoid, transfer or accept the residual risk, with reasons, an owner and a deadline.</li>
+                    <li>KRIs, incidents and fixes are tracked; internal audit can give independent assurance.</li>
+                </ol>
+            </div>
+            <div class="sub-section">
+                <h3 class="sub-point-1">Example</h3>
+                <p>An AI agent reads customer data outside its permitted scope. The team restricts its access or pauses the feature, reports the incident and brings in security and privacy. The CAIO escalates by severity. The feature returns only when the controls pass and the right person approves.</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">Practical Risk Mitigation Tools</h2>
+            <p class="intro-text">Four groups of tools, each producing evidence for a go/no-go decision.</p>
+            <table class="content-table">
+                <thead>
+                    <tr><th>Group</th><th>Tools</th><th>What they do</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Detect</td><td>Red teaming, stress testing, audits</td><td>Authorised attacks to find weaknesses; tests at load and unusual inputs; evidence-based checks against policy</td></tr>
+                    <tr><td>Document</td><td>Model cards <sup><a href="#ref-3">[3]</a></sup>, data documentation (datasheets) <sup><a href="#ref-4">[4]</a></sup></td><td>Record intended use, limits, evaluation results, data origin and rights</td></tr>
+                    <tr><td>Mitigate</td><td>Differential privacy <sup><a href="#ref-5">[5]</a></sup>, fairness constraints, interpretability tools</td><td>Bound what output reveals about any one person; limit gaps between groups; help diagnose model behaviour</td></tr>
+                    <tr><td>Govern</td><td>Approval workflows, deployment gates</td><td>Decide who approves with what evidence; block release until criteria are met</td></tr>
+                </tbody>
+            </table>
+            <figure class="tool-diagram">
+                <svg role="img" aria-label="A risk-based deployment lifecycle in nine steps. Top row: design and data review, model evaluation, red teaming and stress tests, risk assessment and approval, deployment gate. The gate leads down to the bottom row, read right to left: controlled rollout, monitoring and audit, remediation or rollback, re-evaluation, which loops back to design." viewBox="0 0 1120 300">
+                    <defs>
+                        <marker id="gate-arrow" markerWidth="10" markerHeight="10" markerUnits="strokeWidth" orient="auto" refX="9" refY="3">
+                            <path d="M0,0 L0,6 L9,3 z" fill="currentColor"></path>
+                        </marker>
+                    </defs>
+                    <rect class="node" x="30" y="30" width="190" height="60" rx="12"></rect>
+                    <text x="125" y="60">Design &amp; data review</text>
+                    <rect class="node" x="250" y="30" width="190" height="60" rx="12"></rect>
+                    <text x="345" y="60">Model evaluation</text>
+                    <rect class="node" x="470" y="30" width="190" height="60" rx="12"></rect>
+                    <text x="565" y="60">Red teaming, stress tests</text>
+                    <rect class="node" x="690" y="30" width="190" height="60" rx="12"></rect>
+                    <text x="785" y="60">Risk assessment, approval</text>
+                    <rect class="node-alert" x="910" y="30" width="190" height="60" rx="12"></rect>
+                    <text x="1005" y="60">Deployment gate</text>
+                    <path class="arrow" d="M220 60 H246" marker-end="url(#gate-arrow)"></path>
+                    <path class="arrow" d="M440 60 H466" marker-end="url(#gate-arrow)"></path>
+                    <path class="arrow" d="M660 60 H686" marker-end="url(#gate-arrow)"></path>
+                    <path class="arrow" d="M880 60 H906" marker-end="url(#gate-arrow)"></path>
+                    <path class="arrow" d="M1005 90 V166" marker-end="url(#gate-arrow)"></path>
+
+                    <rect class="node" x="910" y="170" width="190" height="60" rx="12"></rect>
+                    <text x="1005" y="200">Controlled rollout</text>
+                    <rect class="node" x="690" y="170" width="190" height="60" rx="12"></rect>
+                    <text x="785" y="200">Monitoring &amp; audit</text>
+                    <rect class="node" x="470" y="170" width="190" height="60" rx="12"></rect>
+                    <text x="565" y="200">Remediation or rollback</text>
+                    <rect class="node" x="250" y="170" width="190" height="60" rx="12"></rect>
+                    <text x="345" y="200">Re-evaluation</text>
+                    <path class="arrow" d="M910 200 H884" marker-end="url(#gate-arrow)"></path>
+                    <path class="arrow" d="M690 200 H664" marker-end="url(#gate-arrow)"></path>
+                    <path class="arrow" d="M470 200 H444" marker-end="url(#gate-arrow)"></path>
+                    <path class="arrow" d="M250 200 H125 V94" marker-end="url(#gate-arrow)"></path>
+                    <text class="small" x="565" y="272">Re-run the loop after any material change to the model, data, prompts, tools or use case.</text>
+                </svg>
+                <figcaption><strong>Figure 1.</strong> The gate sits in the middle of the lifecycle, not at its end: everything after it exists because passing the gate does not remove the remaining risk.</figcaption>
+            </figure>
+            <div class="sub-section">
+                <h3 class="sub-point-1">CAIO lens</h3>
+                <p>Set controls by risk tier. Require measurable acceptance criteria, a risk owner, test evidence, a named person who accepts residual risk, and a monitoring and rollback plan. Do not let the delivery team approve its own exceptions when it has a conflict of interest.</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">Embedding Ethics in the AI Lifecycle</h2>
+            <p class="intro-text">Ethics by design: each stage has a checkpoint with criteria, evidence and an owner.</p>
+            <table class="content-table">
+                <thead>
+                    <tr><th>Stage</th><th>Ethical checkpoint</th><th>Evidence</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Idea</td><td>Is the purpose legitimate? Who benefits, who could be harmed?</td><td>Ethical impact assessment, stakeholder map</td></tr>
+                    <tr><td>Data collection</td><td>Origin, rights of use, consent where needed, representativeness</td><td>Data documentation, consent records</td></tr>
+                    <tr><td>Development</td><td>Measure bias, choose fairness criteria, try de-biasing</td><td>Per-group metrics, mitigation records</td></tr>
+                    <tr><td>Validation</td><td>Risk, privacy, fairness and explainability reviewed together</td><td>Evaluation report, cross-functional review</td></tr>
+                    <tr><td>Deployment</td><td>Approval on evidence, residual risk, human oversight</td><td>Gate and approval record</td></tr>
+                    <tr><td>Operations</td><td>Track impact, feedback and complaints; re-assess on change</td><td>Monitoring reports, feedback log, remediation plan</td></tr>
+                </tbody>
+            </table>
+            <p>Stakeholder feedback must be able to change the design, or stop the release. Otherwise it is only a formality.</p>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">Don't Confuse</h2>
+            <ul class="outline-list">
+                <li><strong>Risk reporting vs. escalation:</strong> reporting informs; escalation moves the issue to whoever can decide.</li>
+                <li><strong>Governance vs. risk management:</strong> governance sets who decides and by what rules; risk management identifies, assesses, treats and monitors.</li>
+                <li><strong>Accountability vs. blame:</strong> accountability names who answers for a decision and its fix, not whom to punish.</li>
+                <li><strong>Red teaming vs. stress testing vs. audit:</strong> find weaknesses as an attacker; test operating limits; check evidence and compliance.</li>
+                <li><strong>Approval workflow vs. deployment gate:</strong> who decides and how vs. the conditions that must be met to move on.</li>
+                <li><strong>Differential privacy vs. anonymisation:</strong> a mathematical limit on what output reveals about one person vs. removing identifiers, which can sometimes be reversed.</li>
+            </ul>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">Check Yourself</h2>
+            <ol class="outline-list">
+                <li>Describe one method for embedding ethical reflection into the AI development lifecycle.</li>
+                <li>Why must a CAIO lead with transparency and accountability when managing AI risk?</li>
+                <li>A CAIO has a KPI for deployment speed and can approve every risk exception. How would you redesign this to keep independent challenge?</li>
+                <li>An ethical review finds unfair impact the day before release. How do you handle the business pressure and the go/no-go decision?</li>
+            </ol>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">References</h2>
+            <ol class="outline-list">
+                <li id="ref-1">NIST. <em>AI Risk Management Framework (AI RMF 1.0)</em>. The source of the Govern, Map, Measure and Manage functions used as a structure for AI governance. <a href="https://www.nist.gov/itl/ai-risk-management-framework" rel="noopener noreferrer" target="_blank">Read the original</a>.</li>
+                <li id="ref-2">ISO/IEC 42001:2023. <em>Information technology — Artificial intelligence — Management system</em>. The international standard for establishing and improving an AI management system. <a href="https://www.iso.org/standard/42001" rel="noopener noreferrer" target="_blank">Read the original</a>.</li>
+                <li id="ref-3">Mitchell, M., et al. (2019). <em>Model Cards for Model Reporting</em>. Proposes the short document that states a model's intended use, limits and evaluation results. <a href="https://arxiv.org/abs/1810.03993" rel="noopener noreferrer" target="_blank">Read the original</a>.</li>
+                <li id="ref-4">Gebru, T., et al. <em>Datasheets for Datasets</em>. Proposes standard documentation of how a dataset was created and what it should be used for. <a href="https://arxiv.org/abs/1803.09010" rel="noopener noreferrer" target="_blank">Read the original</a>.</li>
+                <li id="ref-5">NIST. <em>Guidelines for Evaluating Differential Privacy Guarantees</em>. Explains what a differential privacy guarantee means and how to judge one, including the privacy parameters. <a href="https://www.nist.gov/publications/guidelines-evaluating-differential-privacy-guarantees" rel="noopener noreferrer" target="_blank">Read the original</a>.</li>
+            </ol>
+        </section>
+
+        <p class="helper-text"><a href="07-ai-risk-three-layers.html">← Module 7 · The Three Layers of AI Risk</a> · Next: <a href="09-review-questions.html">Module 9 · Review Questions →</a></p>
+    </article>
+
+    <script src="../../pages-scripts.js"></script>
+</body>
+</html>

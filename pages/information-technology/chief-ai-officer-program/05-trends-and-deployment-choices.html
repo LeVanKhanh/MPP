@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Trends and Deployment Choices - My Personal Planet</title>
+    <link rel="stylesheet" href="../../pages-styles.css">
+    <link rel="stylesheet" href="../../diagram-styles.css">
+</head>
+<body>
+    <article class="content-article">
+        <header class="article-header">
+            <h1 class="page-title">Module 5 · Trends and Deployment Choices</h1>
+            <p class="page-subtitle">Open models, agents, edge and quantum each trade one kind of control for another, and they are not equally mature.</p>
+            <p class="page-meta">Published: <time datetime="2026-12-13">December 13, 2026</time></p>
+        </header>
+
+        <div class="summary-box">
+            <p>In one minute</p>
+            <ul class="outline-list">
+                <li><strong>Open models</strong> give more control over data and customisation, and more responsibility for running them.</li>
+                <li><strong>AI agents</strong> plan and use tools to reach a goal. More autonomy needs more governance.</li>
+                <li><strong>Edge AI</strong> runs models near the data, for speed, privacy and offline use. It is about <em>where</em> AI runs, not a kind of algorithm.</li>
+                <li><strong>Quantum computing cloud</strong> gives remote access to quantum hardware. For AI it is still mostly research.</li>
+                <li>Invest by proven maturity and value, not by hype.</li>
+            </ul>
+        </div>
+
+        <section class="content-section">
+            <h2 class="main-point">Open-source and Open-weight AI</h2>
+            <p class="intro-text">Open-source AI grants the freedoms to use, study, modify and share the system under its licence. <sup><a href="#ref-1">[1]</a></sup> Open-weight AI only publishes the trained weights, often with limits on use.</p>
+            <ul class="outline-list">
+                <li><strong>Opportunities:</strong> self-hosting, customisation, control over data, less dependence on one vendor.</li>
+                <li><strong>Costs:</strong> GPUs, MLOps, security, model updates and licence checks can raise the total cost of ownership.</li>
+            </ul>
+            <div class="sub-section">
+                <h3 class="sub-point-1">CAIO lens</h3>
+                <p>Compare a managed API with a self-hosted model on task quality, TCO, data sovereignty, team skills and lock-in. Check the licence for commercial use, modification and redistribution. An open model is not automatically cheaper or safer.</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">Autonomous Agents and Orchestration</h2>
+            <p class="intro-text">An AI agent uses a model, state and tools to pursue a goal with some autonomy. Orchestration coordinates the steps, tools, agents and business process.</p>
+            <figure class="tool-diagram">
+                <svg role="img" aria-label="The agent loop: goal, plan or decide, act with tools, observe, evaluate, with an arrow back from evaluate to plan when another iteration is needed. A band underneath lists the controls that apply throughout: policy, least privilege, human approval for high-impact actions, step and cost limits, audit log and a stop switch." viewBox="0 0 1120 270">
+                    <defs>
+                        <marker id="agent-arrow" markerWidth="10" markerHeight="10" markerUnits="strokeWidth" orient="auto" refX="9" refY="3">
+                            <path d="M0,0 L0,6 L9,3 z" fill="currentColor"></path>
+                        </marker>
+                    </defs>
+                    <rect class="node" x="30" y="40" width="180" height="60" rx="12"></rect>
+                    <text x="120" y="70">Goal</text>
+                    <rect class="node" x="250" y="40" width="180" height="60" rx="12"></rect>
+                    <text x="340" y="70">Plan / decide</text>
+                    <rect class="node-alert" x="470" y="40" width="180" height="60" rx="12"></rect>
+                    <text x="560" y="70">Act with tools</text>
+                    <rect class="node" x="690" y="40" width="180" height="60" rx="12"></rect>
+                    <text x="780" y="70">Observe</text>
+                    <rect class="node" x="910" y="40" width="180" height="60" rx="12"></rect>
+                    <text x="1000" y="70">Evaluate</text>
+                    <path class="arrow" d="M210 70 H246" marker-end="url(#agent-arrow)"></path>
+                    <path class="arrow" d="M430 70 H466" marker-end="url(#agent-arrow)"></path>
+                    <path class="arrow" d="M650 70 H686" marker-end="url(#agent-arrow)"></path>
+                    <path class="arrow" d="M870 70 H906" marker-end="url(#agent-arrow)"></path>
+                    <path class="arrow" d="M1000 100 V150 H340 V104" marker-end="url(#agent-arrow)"></path>
+                    <text class="small" x="670" y="166">iterate when needed</text>
+                    <rect class="band" x="30" y="200" width="1060" height="46" rx="10"></rect>
+                    <text x="560" y="223">Throughout: policy · least privilege · approval for high-impact actions · step and cost limits · audit log · stop switch</text>
+                </svg>
+                <figcaption><strong>Figure 1.</strong> The highlighted step is where an agent touches real systems, so it is where most of the controls in the band must bite.</figcaption>
+            </figure>
+            <ul class="outline-list">
+                <li><strong>Uses:</strong> IT operations, customer support, document processing, internal workflows.</li>
+                <li><strong>Risks:</strong> prompt injection, errors that compound over steps, acting beyond permissions ("excessive agency"), endless loops, cost, and actions that are hard to trace. <sup><a href="#ref-2">[2]</a></sup></li>
+            </ul>
+            <div class="sub-section">
+                <h3 class="sub-point-1">CAIO lens</h3>
+                <p>Use <strong>bounded autonomy</strong>: least privilege, human approval for high-impact actions, limits on steps and cost, an audit trail and a way to stop. If the process is stable, a fixed workflow is usually better than an agent. Use an agent only when its flexibility adds measurable value.</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">Edge AI</h2>
+            <p class="intro-text">Running inference at or near the source of data (a device, gateway or local server) instead of only in a central cloud.</p>
+            <ul class="outline-list">
+                <li><strong>Gains:</strong> lower latency, less data sent over the network, offline operation, better privacy.</li>
+                <li><strong>Limits:</strong> memory, power and compute on the device, so models are often quantized or pruned.</li>
+                <li><strong>Uses:</strong> defect detection on a factory line, on-site camera analytics, predictive maintenance.</li>
+                <li><strong>Cloud-edge hybrid:</strong> train in the cloud, run at the edge, and balance latency, privacy and cost between them.</li>
+            </ul>
+            <div class="sub-section">
+                <h3 class="sub-point-1">CAIO lens</h3>
+                <p>Decide by latency, connectivity and privacy needs. Plan how hundreds of devices get safe model updates, version control and a fallback when the model fails.</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">Quantum Computing Cloud</h2>
+            <p class="intro-text">Remote access through the cloud to quantum processors (QPUs) or simulators, usually combined with classical computers.</p>
+            <ul class="outline-list">
+                <li>Core ideas: qubit, quantum circuit, measurement, hybrid quantum-classical workflow.</li>
+                <li>Uses today are mostly experiments: optimisation, molecular simulation, quantum machine learning.</li>
+                <li>A simulator runs on classical hardware, so it cannot prove a quantum advantage.</li>
+            </ul>
+            <div class="sub-section">
+                <h3 class="sub-point-1">CAIO lens</h3>
+                <p>Keep it in a sandbox. Benchmark against classical baselines and weigh noise, cost and scalability before any production investment. Do not treat quantum AI as being as mature as edge AI.</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">Don't Confuse</h2>
+            <ul class="outline-list">
+                <li><strong>Open-weight vs. open-source:</strong> being able to download weights does not mean you may use them for any purpose.</li>
+                <li><strong>Agent vs. workflow:</strong> a workflow follows fixed steps; an agent chooses its next step. More choice means more to govern.</li>
+                <li><strong>Single-agent vs. multi-agent:</strong> more agents are not automatically better; they add coordination cost and failure points.</li>
+                <li><strong>Edge AI vs. edge training:</strong> edge AI usually means inference at the edge; training can still happen in the cloud.</li>
+            </ul>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">Check Yourself</h2>
+            <ol class="outline-list">
+                <li>Explain the difference between open-source and proprietary foundation models, and why a CAIO might choose one over the other.</li>
+                <li>When does a self-hosted model have a better TCO than a managed API?</li>
+                <li>Which trend (agents, edge, open-source, multimodal) would disrupt your industry most, and why?</li>
+                <li>In your own words, how could quantum computing affect enterprise AI strategy in the future? What evidence would justify investing now?</li>
+            </ol>
+        </section>
+
+        <section class="content-section">
+            <h2 class="main-point">References</h2>
+            <ol class="outline-list">
+                <li id="ref-1">Open Source Initiative. <em>The Open Source AI Definition 1.0</em>. Defines open-source AI by the freedoms to use, study, modify and share, which is the test that separates it from open-weight releases. <a href="https://opensource.org/ai/open-source-ai-definition" rel="noopener noreferrer" target="_blank">Read the original</a>.</li>
+                <li id="ref-2">OWASP Gen AI Security Project. <em>OWASP Top 10 for LLM Applications 2025</em>. Lists prompt injection and excessive agency among the main risks of LLM applications and agents. <a href="https://genai.owasp.org/llm-top-10/" rel="noopener noreferrer" target="_blank">Read the original</a>.</li>
+            </ol>
+        </section>
+
+        <p class="helper-text"><a href="04-foundation-models-and-generative-ai.html">← Module 4 · Foundation Models and Generative AI</a> · Next: <a href="06-scaling-and-adoption.html">Module 6 · Scaling and Adoption →</a></p>
+    </article>
+
+    <script src="../../pages-scripts.js"></script>
+</body>
+</html>

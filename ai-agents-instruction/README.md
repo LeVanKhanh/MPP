@@ -36,4 +36,12 @@ Templates: `pages/studying-en/template-lesson.html`, `pages/studying-en/template
 
 ### mpp-writer (articles)
 
-Not moved yet: its rules are still in `.claude/mpp-writer/`.
+| File | What it holds |
+|---|---|
+| `ai-agents-instruction/mpp-writer/html-menu-rules.md` | Templates, allowed classes, inline SVG diagrams, references markup, file names, `page-meta`, menu registration, final checklist |
+| `ai-agents-instruction/mpp-writer/catalog-series.md` | The fixed frame of knowledge-catalog pages (item page and overview page), for the bias and tool series |
+| `ai-agents-instruction/mpp-writer/series-conventions.md` | Per-series decisions: example scenes already used, file names, menus, open questions |
+
+Each series folder also keeps its own `domain-ubiquitous-language.md`, the series' term dictionary, next to its articles.
+
+Templates: `pages/template-notes.html`, `pages/template-poetry.html`.

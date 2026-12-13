@@ -8,7 +8,7 @@
        <link rel="stylesheet" href="../../diagram-styles.css">
 
    Số cấp ../ đếm như pages-styles.css. Quy tắc markup và ràng buộc bắt buộc
-   nằm ở .claude/mpp-writer/html-menu-rules.md mục 3.1.
+   nằm ở ai-agents-instruction/mpp-writer/html-menu-rules.md mục 3.1.
 
    Màu đều đi qua biến CSS để hình đổi theo body.dark-theme. Không viết mã
    màu thẳng vào thuộc tính fill hay stroke trong SVG.

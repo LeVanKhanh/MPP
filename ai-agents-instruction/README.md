@@ -1,6 +1,8 @@
-# AGENTS.md - My Personal Planet
+# AI agent instructions - My Personal Planet
 
-This is the entry file for AI agents that work in this repo. It holds only this repo's own rules. The agents' workflows live outside the repo; when an agent works here, it reads this file first, then the rule files listed for it below.
+This folder holds this repo's own instructions for any AI agent or assistant, whatever model or tool it runs on. It is plain Markdown and needs no setup. An agent that works in this repo reads this file first, then the files listed for its task below.
+
+The agents' own workflows are kept outside this repo. This folder covers only what is specific to the repo: its structure, its page rules and its menus.
 
 ## The repo
 
@@ -16,8 +18,9 @@ This is the entry file for AI agents that work in this repo. It holds only this 
 - This repo is **public**. Never write private or personal details into any file here: no names of family members, children's ages or progress, or private notes.
 - Never invent sources. Every link on a page must be checked live before it is added.
 - Ask before registering a new page in the menus.
+- Keep this folder tool-neutral: plain Markdown instructions only, no settings or configuration for a particular AI model or tool.
 
-## Rule files by agent
+## Instructions by agent
 
 Paths are relative to the repo root.
 
@@ -25,9 +28,9 @@ Paths are relative to the repo root.
 
 | File | What it holds |
 |---|---|
-| `.agents/en-tutor/topic-inventory.md` | Levels and folders, wordlist grep commands, placeholder topic pages and their suggested order |
-| `.agents/en-tutor/lesson-pages.md` | How to build a topic (lesson) page, word and sentence rules, video markup, menu registration |
-| `.agents/en-tutor/plan-pages.md` | Weekly plan pages: file names, page structure, plan menu |
+| `ai-agents-instruction/en-tutor/topic-inventory.md` | Levels and folders, wordlist grep commands, placeholder topic pages and their suggested order |
+| `ai-agents-instruction/en-tutor/lesson-pages.md` | How to build a topic (lesson) page, word and sentence rules, video markup, menu registration |
+| `ai-agents-instruction/en-tutor/plan-pages.md` | Weekly plan pages: file names, page structure, plan menu |
 
 Templates: `pages/studying-en/template-lesson.html`, `pages/studying-en/template-plan-lesson.html`.
 

@@ -75,6 +75,7 @@ Diagrams follow `html-menu-rules.md` (inline SVG, `diagram-styles.css`, no colou
 - Each question links to the module that answers it.
 - A sample answer only where the source gives a reviewed answer, inside `<details><summary>Sample answer</summary>…</details>`. Never publish the author's own draft answers.
 - End with one **Final Exercise**: an open case that needs modules from at least two stages.
+- A series may also get a multiple-choice quiz set for quick recall, next to the review page and never in its place: see `quizzes.md`.
 
 ## 8. Source material
 

@@ -41,6 +41,7 @@ Templates: `pages/studying-en/template-lesson.html`, `pages/studying-en/template
 | `ai-agents-instruction/mpp-writer/html-menu-rules.md` | Templates, allowed classes, inline SVG diagrams, references markup, file names, `page-meta`, menu registration, final checklist |
 | `ai-agents-instruction/mpp-writer/catalog-series.md` | The fixed frame of knowledge-catalog pages (item page and overview page), for the bias and tool series |
 | `ai-agents-instruction/mpp-writer/study-notes.md` | The fixed frame of study-notes series (hub with roadmap and mind map, module page, review page), length cap, checklist |
+| `ai-agents-instruction/mpp-writer/quizzes.md` | The quiz engine in `quizzes/`: config and question files, writing original questions, menu entry, the answer-key check in the preview |
 | `ai-agents-instruction/mpp-writer/series-conventions.md` | Per-series decisions: example scenes already used, file names, menus, open questions |
 
 Each series folder also keeps its own `domain-ubiquitous-language.md`, the series' term dictionary, next to its articles.

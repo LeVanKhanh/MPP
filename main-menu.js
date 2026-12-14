@@ -6637,6 +6637,13 @@ var mainMenu = [
                                 icon: "fas fa-file-alt",
                                 subItems: [],
                             },
+                            {
+                                title: "Quizzes",
+                                route: "quizzes/quizzes.html?config=../pages/information-technology/chief-ai-officer-program/quizzes/quizzes-main.js",
+                                hash: "#/caio-quizzes",
+                                icon: "fas fa-file-alt",
+                                subItems: [],
+                            },
                         ],
                     },
                     {

@@ -6888,6 +6888,13 @@ var mainMenuVn = [
                                 icon: "fas fa-file-alt",
                                 subItems: [],
                             },
+                            {
+                                title: "Bài Quiz",
+                                route: "quizzes/quizzes.html?config=../pages/information-technology/chief-ai-officer-program/quizzes/quizzes-main.js",
+                                hash: "#/caio-quizzes",
+                                icon: "fas fa-file-alt",
+                                subItems: [],
+                            },
                         ],
                     },
                     {

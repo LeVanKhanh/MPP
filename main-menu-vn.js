@@ -50,6 +50,19 @@ var mainMenuVn = [
         icon: "fas fa-book",
         subItems: [
             {
+                title: "Kỹ Năng Mềm",
+                icon: "fas fa-folder",
+                subItems: [
+                    {
+                        title: "Giao Tiếp Lãnh Đạo, Tạo Ảnh Hưởng và Xây Dựng Niềm Tin (EN)",
+                        route: "pages/reading-studying/soft-skills/executive-english-influence-trust.html",
+                        hash: "#/executive-english-influence-trust",
+                        icon: "fas fa-file-alt",
+                        subItems: [],
+                    },
+                ],
+            },
+            {
                 title: "Lãnh Đạo",
                 icon: "fas fa-folder",
                 subItems: [

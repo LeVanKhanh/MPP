@@ -50,6 +50,19 @@ var mainMenu = [
         icon: "fas fa-book",
         subItems: [
             {
+                title: "Soft Skills",
+                icon: "fas fa-folder",
+                subItems: [
+                    {
+                        title: "Executive Communication, Influence and Trust Building",
+                        route: "pages/reading-studying/soft-skills/executive-english-influence-trust.html",
+                        hash: "#/executive-english-influence-trust",
+                        icon: "fas fa-file-alt",
+                        subItems: [],
+                    },
+                ],
+            },
+            {
                 title: "Leadership",
                 icon: "fas fa-folder",
                 subItems: [
